@@ -1,0 +1,25 @@
+var structsim_1_1season_1_1_season =
+[
+    [ "animals", "structsim_1_1season_1_1_season.html#a20e650724927c8fac38674ca09d56617", null ],
+    [ "day", "structsim_1_1season_1_1_season.html#a3305c11794fe89e09807534021cb242c", null ],
+    [ "farmhouse", "structsim_1_1season_1_1_season.html#ad5444b6b08d8cbc7bc449eca02a807ef", null ],
+    [ "height", "structsim_1_1season_1_1_season.html#a4fbaef2e86a6e1117f3cde8f5bab591a", null ],
+    [ "items", "structsim_1_1season_1_1_season.html#a85734173ee39a0cf0046e0bc20679679", null ],
+    [ "moisture", "structsim_1_1season_1_1_season.html#a78aa5f19018cdb631c885b09ca6efcff", null ],
+    [ "money", "structsim_1_1season_1_1_season.html#a40b1db86b85f20acea79046006873107", null ],
+    [ "nextAnimalId", "structsim_1_1season_1_1_season.html#af9a7d4f115599b05daa36499fc3cee41", null ],
+    [ "nutrients", "structsim_1_1season_1_1_season.html#ad5ef976661113ae4550de85a65a0bbf1", null ],
+    [ "plant", "structsim_1_1season_1_1_season.html#ab10fc96a2689edad4a2befeaf53149d7", null ],
+    [ "plantCount", "structsim_1_1season_1_1_season.html#a10eb8a49dae7a5ed372912edf7d1d564", null ],
+    [ "plantGrowth", "structsim_1_1season_1_1_season.html#a0c7d4ea3f9ad9d2b7341b2dcb578187b", null ],
+    [ "plantRipe", "structsim_1_1season_1_1_season.html#ad028c01ac4f56d3df288fc39c0f59574", null ],
+    [ "plantStress", "structsim_1_1season_1_1_season.html#a525347851e7572f6d9cfcd800480cdac", null ],
+    [ "raidDay", "structsim_1_1season_1_1_season.html#a95a582046c6b2251626e0d7be22d53fe", null ],
+    [ "rng", "structsim_1_1season_1_1_season.html#a5c4e51560c0b98767e31b63db4913d8b", null ],
+    [ "shopStock", "structsim_1_1season_1_1_season.html#a532242a27221c0c22b88d21db812e595", null ],
+    [ "stamina", "structsim_1_1season_1_1_season.html#acc8509c6cfa598ec9ed0471d21d74fb0", null ],
+    [ "terrain", "structsim_1_1season_1_1_season.html#acb93bd7dc9a5370c565684f8cf8902f3", null ],
+    [ "trough", "structsim_1_1season_1_1_season.html#a010673c511f8759841b3a39f838f8cdc", null ],
+    [ "weather", "structsim_1_1season_1_1_season.html#a47ef111bf5b4b80389c63801df499fea", null ],
+    [ "width", "structsim_1_1season_1_1_season.html#a34c61ce5467870369f8593358d36215c", null ]
+];

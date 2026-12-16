@@ -1,0 +1,25 @@
+var evaluate_8d =
+[
+    [ "playtest::evaluate::Why", "structplaytest_1_1evaluate_1_1_why.html", "structplaytest_1_1evaluate_1_1_why" ],
+    [ "playtest::evaluate::Entry", "structplaytest_1_1evaluate_1_1_entry.html", "structplaytest_1_1evaluate_1_1_entry" ],
+    [ "playtest::evaluate::Evaluation", "structplaytest_1_1evaluate_1_1_evaluation.html", "structplaytest_1_1evaluate_1_1_evaluation" ],
+    [ "playtest::evaluate::OptionResult", "structplaytest_1_1evaluate_1_1_option_result.html", "structplaytest_1_1evaluate_1_1_option_result" ],
+    [ "playtest::evaluate::FairRow", "structplaytest_1_1evaluate_1_1_fair_row.html", "structplaytest_1_1evaluate_1_1_fair_row" ],
+    [ "playtest::evaluate::assert", "namespaceplaytest_1_1evaluate.html#af9b0b4fbabd9dd793d364a73dc4972a3", null ],
+    [ "playtest::evaluate::Average", "namespaceplaytest_1_1evaluate.html#a16a3ace55b6d41055222299d102a84f2", null ],
+    [ "playtest::evaluate::FairEntries", "namespaceplaytest_1_1evaluate.html#a98b27f1cf393e302278f28a6ce4beb14", null ],
+    [ "playtest::evaluate::FairRows", "namespaceplaytest_1_1evaluate.html#a785b6a3c4fec2440893a465fd77fb467", null ],
+    [ "playtest::evaluate::OptionEntries", "namespaceplaytest_1_1evaluate.html#a97838ee13d80c6b2597e2d5b5e3758b1", null ],
+    [ "playtest::evaluate::OptionResults", "namespaceplaytest_1_1evaluate.html#a04a788002aeb174200ae54a50571ce4b", null ],
+    [ "playtest::evaluate::Step", "namespaceplaytest_1_1evaluate.html#af5b6dd433e07839c8022442e2284614c", null ],
+    [ "playtest::evaluate::Step", "namespaceplaytest_1_1evaluate.html#af4e3c7d212515e731fa64c6d2fb4b84b", null ],
+    [ "playtest::evaluate::Step", "namespaceplaytest_1_1evaluate.html#ae4de9c45c8f9e4d45cb7437c511aea15", null ],
+    [ "playtest::evaluate::a", "namespaceplaytest_1_1evaluate.html#ab8ec4b82f2b8d902330372d387327f30", null ],
+    [ "playtest::evaluate::b", "namespaceplaytest_1_1evaluate.html#a6ab6c7182ac1aa092729754bd969c902", null ],
+    [ "playtest::evaluate::data", "namespaceplaytest_1_1evaluate.html#a1f72b5b74a300799a493bc8ff3222061", null ],
+    [ "playtest::evaluate::first", "namespaceplaytest_1_1evaluate.html#a132adaf91795da909eb3145b36a9f839", null ],
+    [ "playtest::evaluate::level", "namespaceplaytest_1_1evaluate.html#a5b80a21159754c8cf4e394939f196a67", null ],
+    [ "playtest::evaluate::seeds", "namespaceplaytest_1_1evaluate.html#a05235d4e0676b4747bcc77ee4b5723f4", null ],
+    [ "playtest::evaluate::unittest", "namespaceplaytest_1_1evaluate.html#a1867f1035c8639e2d4da5dbe9beddf6b", null ],
+    [ "playtest::evaluate::why", "namespaceplaytest_1_1evaluate.html#aef4f20a6fa31ae0a7ead776a4ce5a83d", null ]
+];
