@@ -9,6 +9,6 @@ var namespacescene =
     [ "InventoryScene", "classscene_1_1_inventory_scene.html", "classscene_1_1_inventory_scene" ],
     [ "ShopScene", "classscene_1_1_shop_scene.html", "classscene_1_1_shop_scene" ],
     [ "SellScene", "classscene_1_1_sell_scene.html", "classscene_1_1_sell_scene" ],
-    [ "SCREEN_H", "namespacescene.html#a342792e3eb6ae56c42313f0044ffec69", null ],
-    [ "SCREEN_W", "namespacescene.html#a5be85a9e06b875495aa4abe662eb3d9e", null ]
+    [ "gDataDir", "namespacescene.html#a7c7d5057df60041aed62681647d2dd8a", null ],
+    [ "gLevelPath", "namespacescene.html#a4d8ece2a0a4270b7958574ce3f7777a6", null ]
 ];

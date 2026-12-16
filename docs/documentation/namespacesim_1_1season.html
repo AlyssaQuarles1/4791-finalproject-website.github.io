@@ -136,6 +136,7 @@ Functions</h2></td></tr>
 <tr class="memitem:acdbba33c75e7744e7d29b24ded60bdee" id="r_acdbba33c75e7744e7d29b24ded60bdee"><td class="memItemLeft"><a class="el" href="#a07c7074eb56c02b91f16eab25638dc62">Weather</a>&#160;</td><td class="memItemRight"><a class="el" href="#acdbba33c75e7744e7d29b24ded60bdee">NextWeather</a> (ref <a class="el" href="structsim_1_1season_1_1_season.html">Season</a> s, in <a class="el" href="structsim_1_1defs_1_1_level_def.html">LevelDef</a> level)</td></tr>
 <tr class="memdesc:acdbba33c75e7744e7d29b24ded60bdee"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tomorrow keeps today's weather with chance persistence.  <br /></td></tr>
 <tr class="memitem:a2137f24fbc41a059b653e5a1b1d94561" id="r_a2137f24fbc41a059b653e5a1b1d94561"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a2137f24fbc41a059b653e5a1b1d94561">Chance</a> (in <a class="el" href="structsim_1_1defs_1_1_level_def.html">LevelDef</a> level, <a class="el" href="#a07c7074eb56c02b91f16eab25638dc62">Weather</a> w)</td></tr>
+<tr class="memdesc:a2137f24fbc41a059b653e5a1b1d94561"><td class="mdescLeft">&#160;</td><td class="mdescRight">Raw chance of a given weather.  <br /></td></tr>
 <tr class="memitem:a7725b49a5afd85cbc84c2de3444d5ec8" id="r_a7725b49a5afd85cbc84c2de3444d5ec8"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a7725b49a5afd85cbc84c2de3444d5ec8">Transition</a> (in <a class="el" href="structsim_1_1defs_1_1_level_def.html">LevelDef</a> level, <a class="el" href="#a07c7074eb56c02b91f16eab25638dc62">Weather</a> today, <a class="el" href="#a07c7074eb56c02b91f16eab25638dc62">Weather</a> next)</td></tr>
 <tr class="memdesc:a7725b49a5afd85cbc84c2de3444d5ec8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Chance that weather today is followed by next tomorrow.  <br /></td></tr>
 <tr class="memitem:add6b25b4f39333112243e4ccaee69b97" id="r_add6b25b4f39333112243e4ccaee69b97"><td class="memItemLeft">double[3]&#160;</td><td class="memItemRight"><a class="el" href="#add6b25b4f39333112243e4ccaee69b97">Tomorrow</a> (in <a class="el" href="structsim_1_1season_1_1_season.html">Season</a> s, in <a class="el" href="structsim_1_1defs_1_1_level_def.html">LevelDef</a> level)</td></tr>
@@ -154,11 +155,13 @@ Functions</h2></td></tr>
 <tr class="memitem:a6e303f9322ee9da763d6cd5c6ba68166" id="r_a6e303f9322ee9da763d6cd5c6ba68166"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a6e303f9322ee9da763d6cd5c6ba68166">Buy</a> (ref <a class="el" href="structsim_1_1season_1_1_season.html">Season</a> s, in <a class="el" href="structsim_1_1defs_1_1_game_data.html">GameData</a> data, in <a class="el" href="structsim_1_1defs_1_1_level_def.html">LevelDef</a> level, size_t entry)</td></tr>
 <tr class="memdesc:a6e303f9322ee9da763d6cd5c6ba68166"><td class="mdescLeft">&#160;</td><td class="mdescRight">Buys one of level shop entry (index in level.shop), false if impossible.  <br /></td></tr>
 <tr class="memitem:a10db50acc7a5a4b3a99b14cf4abab8a3" id="r_a10db50acc7a5a4b3a99b14cf4abab8a3"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a10db50acc7a5a4b3a99b14cf4abab8a3">Sell</a> (ref <a class="el" href="structsim_1_1season_1_1_season.html">Season</a> s, in <a class="el" href="structsim_1_1defs_1_1_game_data.html">GameData</a> data, <a class="el" href="namespacesim_1_1defs.html#ac60be73c6067c79c1ccbcf87b9a5bbdf">ItemId</a> item, int count=1)</td></tr>
+<tr class="memdesc:a10db50acc7a5a4b3a99b14cf4abab8a3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sell in the shop.  <br /></td></tr>
 <tr class="memitem:ae24ad24e53e1239e85f7765128d1a0b8" id="r_ae24ad24e53e1239e85f7765128d1a0b8"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ae24ad24e53e1239e85f7765128d1a0b8">PutInTrough</a> (ref <a class="el" href="structsim_1_1season_1_1_season.html">Season</a> s, in <a class="el" href="structsim_1_1defs_1_1_game_data.html">GameData</a> data, <a class="el" href="namespacesim_1_1defs.html#ac60be73c6067c79c1ccbcf87b9a5bbdf">ItemId</a> item, int count=1)</td></tr>
+<tr class="memdesc:ae24ad24e53e1239e85f7765128d1a0b8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Animals can eat or overeat.  <br /></td></tr>
 <tr class="memitem:a9140ad82cbe3596a1c943490781c276c" id="r_a9140ad82cbe3596a1c943490781c276c"><td class="memItemLeft"><a class="el" href="structsim_1_1season_1_1_season.html">Season</a>&#160;</td><td class="memItemRight"><a class="el" href="#a9140ad82cbe3596a1c943490781c276c">Copy</a> (<a class="el" href="structsim_1_1season_1_1_season.html">Season</a> s)</td></tr>
 <tr class="memdesc:a9140ad82cbe3596a1c943490781c276c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Copy with its own arrays (for drag previews).  <br /></td></tr>
 <tr class="memitem:a6a3a3aa62321c5a99715f4801cec330c" id="r_a6a3a3aa62321c5a99715f4801cec330c"><td class="memItemLeft">ulong&#160;</td><td class="memItemRight"><a class="el" href="#a6a3a3aa62321c5a99715f4801cec330c">SeasonHash</a> (in <a class="el" href="structsim_1_1season_1_1_season.html">Season</a> s)</td></tr>
-<tr class="memdesc:a6a3a3aa62321c5a99715f4801cec330c"><td class="mdescLeft">&#160;</td><td class="mdescRight">FNV-1a hash of the whole season (for replay checks and playbacks(?)).  <br /></td></tr>
+<tr class="memdesc:a6a3a3aa62321c5a99715f4801cec330c"><td class="mdescLeft">&#160;</td><td class="mdescRight">FNV-1a hash of the whole season (for replay checks and playbacks(TODO)).  <br /></td></tr>
 <tr class="memitem:ab25eb9297484ea605c4aa173e58da340" id="r_ab25eb9297484ea605c4aa173e58da340"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#ab25eb9297484ea605c4aa173e58da340">assert</a> (s.Buy(<a class="el" href="#a34af5e8137396627f278ffbf9da57129">data</a>, <a class="el" href="#a03f629c00c7e2a3b857ebd4c3a992ef7">level</a>, 0))</td></tr>
 <tr class="memitem:a5ae323e47a2bba37fcfc440a798a370e" id="r_a5ae323e47a2bba37fcfc440a798a370e"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a5ae323e47a2bba37fcfc440a798a370e">assert</a> (s.money==money - level.shop[0].price)</td></tr>
 <tr class="memitem:a77982ed9e76bca2441c961024f6c84be" id="r_a77982ed9e76bca2441c961024f6c84be"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a77982ed9e76bca2441c961024f6c84be">assert</a> (s.items[level.shop[0].id]==7)</td></tr>
@@ -353,6 +356,8 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>Raw chance of a given weather. </p>
 
 </div>
 </div>
@@ -596,6 +601,8 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
+<p>Animals can eat or overeat. </p>
+
 </div>
 </div>
 <a id="a6d16b90198f2d6759c4407251870d6bf" name="a6d16b90198f2d6759c4407251870d6bf"></a>
@@ -669,7 +676,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>FNV-1a hash of the whole season (for replay checks and playbacks(?)). </p>
+<p>FNV-1a hash of the whole season (for replay checks and playbacks(TODO)). </p>
 
 </div>
 </div>
@@ -701,6 +708,8 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>Sell in the shop. </p>
 
 </div>
 </div>

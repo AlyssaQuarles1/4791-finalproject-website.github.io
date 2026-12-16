@@ -122,9 +122,13 @@ Functions</h2></td></tr>
 <tr class="memitem:aae959b17999efb4bbbd8981fb6f97643" id="r_aae959b17999efb4bbbd8981fb6f97643"><td class="memItemLeft"><a class="el" href="structsim_1_1replay_1_1_replay_file.html">ReplayFile</a>&#160;</td><td class="memItemRight"><a class="el" href="#aae959b17999efb4bbbd8981fb6f97643">Record</a> (Game game)</td></tr>
 <tr class="memdesc:aae959b17999efb4bbbd8981fb6f97643"><td class="mdescLeft">&#160;</td><td class="mdescRight">The season of game so far.  <br /></td></tr>
 <tr class="memitem:aa59b3d09069e6732ebe5862c8d979118" id="r_aa59b3d09069e6732ebe5862c8d979118"><td class="memItemLeft">string&#160;</td><td class="memItemRight"><a class="el" href="#aa59b3d09069e6732ebe5862c8d979118">CommandText</a> (in <a class="el" href="structsim_1_1defs_1_1_game_data.html">GameData</a> data, Command command)</td></tr>
+<tr class="memdesc:aa59b3d09069e6732ebe5862c8d979118"><td class="mdescLeft">&#160;</td><td class="mdescRight">Encode command.  <br /></td></tr>
 <tr class="memitem:a7eadb2abfe24cdc61c82b1c79301262d" id="r_a7eadb2abfe24cdc61c82b1c79301262d"><td class="memItemLeft">Command&#160;</td><td class="memItemRight"><a class="el" href="#a7eadb2abfe24cdc61c82b1c79301262d">ParseCommand</a> (in <a class="el" href="structsim_1_1defs_1_1_game_data.html">GameData</a> data, string text)</td></tr>
+<tr class="memdesc:a7eadb2abfe24cdc61c82b1c79301262d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Decode command.  <br /></td></tr>
 <tr class="memitem:a5405c0918fa6c00fb72acb87feaeebee" id="r_a5405c0918fa6c00fb72acb87feaeebee"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a5405c0918fa6c00fb72acb87feaeebee">WriteReplay</a> (<a class="el" href="structsim_1_1replay_1_1_replay_file.html">ReplayFile</a> r, string path)</td></tr>
+<tr class="memdesc:a5405c0918fa6c00fb72acb87feaeebee"><td class="mdescLeft">&#160;</td><td class="mdescRight">Save the game log.  <br /></td></tr>
 <tr class="memitem:aaea042edf49b54fbf81c127b38b59386" id="r_aaea042edf49b54fbf81c127b38b59386"><td class="memItemLeft"><a class="el" href="structsim_1_1replay_1_1_replay_file.html">ReplayFile</a>&#160;</td><td class="memItemRight"><a class="el" href="#aaea042edf49b54fbf81c127b38b59386">ReadReplay</a> (string path)</td></tr>
+<tr class="memdesc:aaea042edf49b54fbf81c127b38b59386"><td class="mdescLeft">&#160;</td><td class="mdescRight">Start game replay.  <br /></td></tr>
 <tr class="memitem:a654615ec3228097d0b226b3126951b0c" id="r_a654615ec3228097d0b226b3126951b0c"><td class="memItemLeft">game.&#160;</td><td class="memItemRight"><a class="el" href="#a654615ec3228097d0b226b3126951b0c">Do</a> (Area(<a class="el" href="#a996198623f370d60e0616bffc733daec">rake</a>, 0, 0, 5, 1))</td></tr>
 <tr class="memitem:a8951fc2745e1b07a1b4246b15342738c" id="r_a8951fc2745e1b07a1b4246b15342738c"><td class="memItemLeft">game.&#160;</td><td class="memItemRight"><a class="el" href="#a8951fc2745e1b07a1b4246b15342738c">Do</a> (Action(<a class="el" href="#a996198623f370d60e0616bffc733daec">rake</a>, 7, 2))</td></tr>
 <tr class="memitem:a5b834be7fc2fb665286d7a35842daede" id="r_a5b834be7fc2fb665286d7a35842daede"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a5b834be7fc2fb665286d7a35842daede">while</a> (!game.raiding) <a class="el" href="namespacesim_1_1game.html#ab8b879842e79af0f4d3f8e963ec6cc2a">game.Do</a>(EndDayCommand())</td></tr>
@@ -176,6 +180,8 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>Encode command. </p>
 
 </div>
 </div>
@@ -232,6 +238,8 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
+<p>Decode command. </p>
+
 </div>
 </div>
 <a id="aaea042edf49b54fbf81c127b38b59386" name="aaea042edf49b54fbf81c127b38b59386"></a>
@@ -248,6 +256,8 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>Start game replay. </p>
 
 </div>
 </div>
@@ -343,6 +353,8 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>Save the game log. </p>
 
 </div>
 </div>

@@ -10,5 +10,8 @@ var dataeditor_8d =
       [ "dataeditor::ref_", "namespacedataeditor.html#acfa140aa817361d8ca16b44b974b85fcaa1971ce2b576c742c50e400a8786754b", null ],
       [ "dataeditor::refList", "namespacedataeditor.html#acfa140aa817361d8ca16b44b974b85fca27ea5ae9db7716fa47ee163ac2cbf024", null ],
       [ "dataeditor::tile", "namespacedataeditor.html#acfa140aa817361d8ca16b44b974b85fca660b6b370d93dfe8243b6dcc08d52c93", null ]
-    ] ]
+    ] ],
+    [ "dataeditor::DrawTile", "namespacedataeditor.html#a65f2f5011a72a39cfb57467bfeebe282", null ],
+    [ "dataeditor::Outline", "namespacedataeditor.html#a6c34cc55f26071f743c09285f544b1d4", null ],
+    [ "dataeditor::TileSetSize", "namespacedataeditor.html#a9811e1099003a2c49da369aa6d22811e", null ]
 ];

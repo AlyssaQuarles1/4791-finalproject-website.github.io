@@ -115,9 +115,39 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('namespacejsonw
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
 <tr class="memitem:ad8cfedb3df5d4f916d9ab746c9ea167a" id="r_ad8cfedb3df5d4f916d9ab746c9ea167a"><td class="memItemLeft">string&#160;</td><td class="memItemRight"><a class="el" href="#ad8cfedb3df5d4f916d9ab746c9ea167a">ValueText</a> (JSONValue v, string[] order=[])</td></tr>
+<tr class="memdesc:ad8cfedb3df5d4f916d9ab746c9ea167a"><td class="mdescLeft">&#160;</td><td class="mdescRight">json text for a value: keys in schema order (rest after, sorted), floats kept short  <br /></td></tr>
 <tr class="memitem:a6b63d54b21bda51b4a98e3eed8cc57fe" id="r_a6b63d54b21bda51b4a98e3eed8cc57fe"><td class="memItemLeft">string&#160;</td><td class="memItemRight"><a class="el" href="#a6b63d54b21bda51b4a98e3eed8cc57fe">TableText</a> (JSONValue[] rows, JSONValue[] columns)</td></tr>
+<tr class="memdesc:a6b63d54b21bda51b4a98e3eed8cc57fe"><td class="mdescLeft">&#160;</td><td class="mdescRight">a whole file, one row per line  <br /></td></tr>
+<tr class="memitem:ae97ba327e9487d755c8f9f92d878a4b3" id="r_ae97ba327e9487d755c8f9f92d878a4b3"><td class="memItemLeft">string&#160;</td><td class="memItemRight"><a class="el" href="#ae97ba327e9487d755c8f9f92d878a4b3">ObjectText</a> (JSONValue obj, string[] order, string[][string] columnsOf)</td></tr>
 </table>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
+<a id="ae97ba327e9487d755c8f9f92d878a4b3" name="ae97ba327e9487d755c8f9f92d878a4b3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae97ba327e9487d755c8f9f92d878a4b3">&#9670;&#160;</a></span>ObjectText()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">string jsonwriter::ObjectText </td>
+          <td>(</td>
+          <td class="paramtype">JSONValue</td>          <td class="paramname"><span class="paramname"><em>obj</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">string[]</td>          <td class="paramname"><span class="paramname"><em>order</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>columnsOf</em></span>[][string]&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>a level file top-level keys in order, lists one row per line, nested keys in column order </p>
+
+</div>
+</div>
 <a id="a6b63d54b21bda51b4a98e3eed8cc57fe" name="a6b63d54b21bda51b4a98e3eed8cc57fe"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a6b63d54b21bda51b4a98e3eed8cc57fe">&#9670;&#160;</a></span>TableText()</h2>
 
@@ -136,6 +166,8 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>a whole file, one row per line </p>
 
 </div>
 </div>
@@ -157,6 +189,8 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>json text for a value: keys in schema order (rest after, sorted), floats kept short </p>
 
 </div>
 </div>

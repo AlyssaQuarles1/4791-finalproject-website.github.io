@@ -132,7 +132,7 @@ Functions</h2></td></tr>
 <tr class="memitem:a04a788002aeb174200ae54a50571ce4b" id="r_a04a788002aeb174200ae54a50571ce4b"><td class="memItemLeft"><a class="el" href="structplaytest_1_1evaluate_1_1_option_result.html">OptionResult</a>[]&#160;</td><td class="memItemRight"><a class="el" href="#a04a788002aeb174200ae54a50571ce4b">OptionResults</a> (<a class="el" href="structplaytest_1_1evaluate_1_1_evaluation.html">Evaluation</a> e)</td></tr>
 <tr class="memdesc:a04a788002aeb174200ae54a50571ce4b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Results of an evaluation of OptionEntries, compared to the first entry (the baseline, needs at least 2 seeds played).  <br /></td></tr>
 <tr class="memitem:a98b27f1cf393e302278f28a6ce4beb14" id="r_a98b27f1cf393e302278f28a6ce4beb14"><td class="memItemLeft"><a class="el" href="structplaytest_1_1evaluate_1_1_entry.html">Entry</a>[]&#160;</td><td class="memItemRight"><a class="el" href="#a98b27f1cf393e302278f28a6ce4beb14">FairEntries</a> (<a class="el" href="structsim_1_1defs_1_1_game_data.html">GameData</a> data, <a class="el" href="structsim_1_1defs_1_1_level_def.html">LevelDef</a> level, string option, string against, string knob, int[] values)</td></tr>
-<tr class="memdesc:a98b27f1cf393e302278f28a6ce4beb14"><td class="mdescLeft">&#160;</td><td class="mdescRight">For every value of a level knob - option, then against, on copies of the data and level with the knob set (throws on an unknown knob).  <br /></td></tr>
+<tr class="memdesc:a98b27f1cf393e302278f28a6ce4beb14"><td class="mdescLeft">&#160;</td><td class="mdescRight">For every value of a level knob - option, then against, on copies of the data and level with the knob set (throws on unknown knob).  <br /></td></tr>
 <tr class="memitem:a785b6a3c4fec2440893a465fd77fb467" id="r_a785b6a3c4fec2440893a465fd77fb467"><td class="memItemLeft"><a class="el" href="structplaytest_1_1evaluate_1_1_fair_row.html">FairRow</a>[]&#160;</td><td class="memItemRight"><a class="el" href="#a785b6a3c4fec2440893a465fd77fb467">FairRows</a> (<a class="el" href="structplaytest_1_1evaluate_1_1_evaluation.html">Evaluation</a> e, int[] values)</td></tr>
 <tr class="memdesc:a785b6a3c4fec2440893a465fd77fb467"><td class="mdescLeft">&#160;</td><td class="mdescRight">Results of an evaluation of FairEntries (needs at least 2 seeds played), BreakEven over the differences is the fair value.  <br /></td></tr>
 <tr class="memitem:a16a3ace55b6d41055222299d102a84f2" id="r_a16a3ace55b6d41055222299d102a84f2"><td class="memItemLeft"><a class="el" href="structplaytest_1_1evaluate_1_1_why.html">Why</a>&#160;</td><td class="memItemRight"><a class="el" href="#a16a3ace55b6d41055222299d102a84f2">Average</a> (<a class="el" href="structplaytest_1_1evaluate_1_1_why.html">Why</a>[] seasons)</td></tr>
@@ -229,7 +229,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>For every value of a level knob - option, then against, on copies of the data and level with the knob set (throws on an unknown knob). </p>
+<p>For every value of a level knob - option, then against, on copies of the data and level with the knob set (throws on unknown knob). </p>
 
 </div>
 </div>
@@ -455,9 +455,9 @@ Variables</h2></td></tr>
 <div class="line">        <a class="code hl_variable" href="#aef4f20a6fa31ae0a7ead776a4ce5a83d">why</a>[k] = w;</div>
 <div class="line">        <span class="keywordflow">return</span> game.outcome == RaidOutcome.won;</div>
 <div class="line">    }</div>
-<div class="ttc" id="anamespaceplaytest_1_1evaluate_html_a05235d4e0676b4747bcc77ee4b5723f4"><div class="ttname"><a href="#a05235d4e0676b4747bcc77ee4b5723f4">playtest::evaluate::seeds</a></div><div class="ttdeci">bool Why[] ulong int seeds</div><div class="ttdef"><b>Definition</b> evaluate.d:125</div></div>
-<div class="ttc" id="anamespaceplaytest_1_1evaluate_html_a132adaf91795da909eb3145b36a9f839"><div class="ttname"><a href="#a132adaf91795da909eb3145b36a9f839">playtest::evaluate::first</a></div><div class="ttdeci">bool Why[] ulong first</div><div class="ttdef"><b>Definition</b> evaluate.d:125</div></div>
-<div class="ttc" id="anamespaceplaytest_1_1evaluate_html_aef4f20a6fa31ae0a7ead776a4ce5a83d"><div class="ttname"><a href="#aef4f20a6fa31ae0a7ead776a4ce5a83d">playtest::evaluate::why</a></div><div class="ttdeci">bool Why[] why</div><div class="ttdef"><b>Definition</b> evaluate.d:125</div></div>
+<div class="ttc" id="anamespaceplaytest_1_1evaluate_html_a05235d4e0676b4747bcc77ee4b5723f4"><div class="ttname"><a href="#a05235d4e0676b4747bcc77ee4b5723f4">playtest::evaluate::seeds</a></div><div class="ttdeci">bool Why[] ulong int seeds</div><div class="ttdef"><b>Definition</b> evaluate.d:121</div></div>
+<div class="ttc" id="anamespaceplaytest_1_1evaluate_html_a132adaf91795da909eb3145b36a9f839"><div class="ttname"><a href="#a132adaf91795da909eb3145b36a9f839">playtest::evaluate::first</a></div><div class="ttdeci">bool Why[] ulong first</div><div class="ttdef"><b>Definition</b> evaluate.d:121</div></div>
+<div class="ttc" id="anamespaceplaytest_1_1evaluate_html_aef4f20a6fa31ae0a7ead776a4ce5a83d"><div class="ttname"><a href="#aef4f20a6fa31ae0a7ead776a4ce5a83d">playtest::evaluate::why</a></div><div class="ttdeci">bool Why[] why</div><div class="ttdef"><b>Definition</b> evaluate.d:121</div></div>
 <div class="ttc" id="anamespacesim_1_1game_html"><div class="ttname"><a href="namespacesim_1_1game.html">sim::game</a></div><div class="ttdef"><b>Definition</b> game.d:1</div></div>
 <div class="ttc" id="astructplaytest_1_1evaluate_1_1_why_html"><div class="ttname"><a href="structplaytest_1_1evaluate_1_1_why.html">playtest::evaluate::Why</a></div><div class="ttdoc">Stats of a season to try to explain result.</div><div class="ttdef"><b>Definition</b> evaluate.d:8</div></div>
 <div class="ttc" id="astructplaytest_1_1evaluate_1_1_why_html_a962d292d00808ff6473930eec94ee964"><div class="ttname"><a href="structplaytest_1_1evaluate_1_1_why.html#a962d292d00808ff6473930eec94ee964">playtest::evaluate::Why::damage</a></div><div class="ttdeci">double damage</div><div class="ttdef"><b>Definition</b> evaluate.d:11</div></div>

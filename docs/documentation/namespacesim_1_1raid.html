@@ -117,6 +117,7 @@ Classes</h2></td></tr>
 <tr class="memitem:Unit" id="r_Unit"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structsim_1_1raid_1_1_unit.html">Unit</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">position in tiles, speed in tiles/s  <a href="structsim_1_1raid_1_1_unit.html#details">More...</a><br /></td></tr>
 <tr class="memitem:Raid" id="r_Raid"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="structsim_1_1raid_1_1_raid.html">Raid</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="structsim_1_1raid_1_1_raid.html" title="Raid state.">Raid</a> state.  <a href="structsim_1_1raid_1_1_raid.html#details">More...</a><br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-enum-members" class="groupheader"><a id="enum-members" name="enum-members"></a>
 Enumerations</h2></td></tr>
@@ -143,6 +144,7 @@ Functions</h2></td></tr>
 <tr class="memitem:a3fccc33bdc912fa13bb9c655d025a701" id="r_a3fccc33bdc912fa13bb9c655d025a701"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a3fccc33bdc912fa13bb9c655d025a701">CountInRange</a> (ref <a class="el" href="structsim_1_1raid_1_1_raid.html">Raid</a> raid, <a class="el" href="#af33046a98e090a301daa0ddd8cd7a227">Team</a> team, Vec2f position, float range)</td></tr>
 <tr class="memdesc:a3fccc33bdc912fa13bb9c655d025a701"><td class="mdescLeft">&#160;</td><td class="mdescRight">Living units of a team within range of a position.  <br /></td></tr>
 <tr class="memitem:a4ea9161a40bcacb4acc0db548f2e500a" id="r_a4ea9161a40bcacb4acc0db548f2e500a"><td class="memItemLeft"><a class="el" href="#a98df803c4321112c771268320ad58078">RaidOutcome</a>&#160;</td><td class="memItemRight"><a class="el" href="#a4ea9161a40bcacb4acc0db548f2e500a">Outcome</a> (in <a class="el" href="structsim_1_1raid_1_1_raid.html">Raid</a> raid)</td></tr>
+<tr class="memdesc:a4ea9161a40bcacb4acc0db548f2e500a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Result of the raid.  <br /></td></tr>
 <tr class="memitem:ad8377b608589e440b91547e9208283db" id="r_ad8377b608589e440b91547e9208283db"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ad8377b608589e440b91547e9208283db">EndRaid</a> (in <a class="el" href="structsim_1_1raid_1_1_raid.html">Raid</a> raid, ref Season s)</td></tr>
 <tr class="memdesc:ad8377b608589e440b91547e9208283db"><td class="mdescLeft">&#160;</td><td class="mdescRight">Remove dead animals.  <br /></td></tr>
 <tr class="memitem:aa46c2ea9f25faf71d0d50e5bb136596c" id="r_aa46c2ea9f25faf71d0d50e5bb136596c"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#aa46c2ea9f25faf71d0d50e5bb136596c">while</a> (<a class="el" href="#a4ea9161a40bcacb4acc0db548f2e500a">Outcome</a>(<a class="el" href="#a0e2b53b95c6d50cb52b4784a07ba7018">raid</a>)==<a class="el" href="#a98df803c4321112c771268320ad58078aaec5b5c21b03037d7c905fde22b80dd7">RaidOutcome.ongoing</a>) <a class="el" href="#ad6227f19f8b3c1637de039f21c7b6960">StepRaid</a>(<a class="el" href="#a0e2b53b95c6d50cb52b4784a07ba7018">raid</a></td></tr>
@@ -502,6 +504,8 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>Result of the raid. </p>
 
 </div>
 </div>

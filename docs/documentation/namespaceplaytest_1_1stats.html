@@ -126,7 +126,7 @@ Functions</h2></td></tr>
 <tr class="memitem:ab64b5925002bd6803af78606f7891f2c" id="r_ab64b5925002bd6803af78606f7891f2c"><td class="memItemLeft"><a class="el" href="structplaytest_1_1stats_1_1_difference.html">Difference</a>&#160;</td><td class="memItemRight"><a class="el" href="#ab64b5925002bd6803af78606f7891f2c">PairedDifference</a> (bool[] a, bool[] b, double z=1.96)</td></tr>
 <tr class="memdesc:ab64b5925002bd6803af78606f7891f2c"><td class="mdescLeft">&#160;</td><td class="mdescRight">a and b played on the same seeds (per-seed differences to cancel out luck hopefully)  <br /></td></tr>
 <tr class="memitem:ac1500e0f58608f58bed5d136a982a7c4" id="r_ac1500e0f58608f58bed5d136a982a7c4"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#ac1500e0f58608f58bed5d136a982a7c4">BreakEven</a> (int[] values, double[] differences)</td></tr>
-<tr class="memdesc:ac1500e0f58608f58bed5d136a982a7c4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Where the differences cross 0 (values ascending), by a straight line between the two values around it (nan -&gt; they never do).  <br /></td></tr>
+<tr class="memdesc:ac1500e0f58608f58bed5d136a982a7c4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Where the differences cross 0 (values ascending), by a straight line between the two values around it (nan -&gt; never).  <br /></td></tr>
 <tr class="memitem:affa469bfba4b2eadcdab51bb6755106d" id="r_affa469bfba4b2eadcdab51bb6755106d"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#affa469bfba4b2eadcdab51bb6755106d">assert</a> (abs(w.low - 0.402)&lt; 1e-9 &amp;&amp;abs(w.high - 0.598)&lt; 1e-9)</td></tr>
 <tr class="memitem:a01e16c813015830bedeea2e0231666b6" id="r_a01e16c813015830bedeea2e0231666b6"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a01e16c813015830bedeea2e0231666b6">assert</a> (d.mean==0.25 &amp;&amp;d.interval.low&lt; 0 &amp;&amp;d.interval.high &gt; 0.25)</td></tr>
 <tr class="memitem:a98235718a9cdbd11bf7a5623de5e37a0" id="r_a98235718a9cdbd11bf7a5623de5e37a0"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a98235718a9cdbd11bf7a5623de5e37a0">assert</a> (<a class="el" href="#ac1500e0f58608f58bed5d136a982a7c4">BreakEven</a>([10, 20, 40], [0.3, 0.1, -0.1])==30 &amp;&amp;isNaN(<a class="el" href="#ac1500e0f58608f58bed5d136a982a7c4">BreakEven</a>([1, 2], [0.1, 0.2])))</td></tr>
@@ -207,7 +207,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Where the differences cross 0 (values ascending), by a straight line between the two values around it (nan -&gt; they never do). </p>
+<p>Where the differences cross 0 (values ascending), by a straight line between the two values around it (nan -&gt; never). </p>
 
 </div>
 </div>

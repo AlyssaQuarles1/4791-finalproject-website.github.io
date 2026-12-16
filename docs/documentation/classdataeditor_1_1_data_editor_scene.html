@@ -120,9 +120,11 @@ Inheritance diagram for dataeditor::DataEditorScene:</div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:a0845f215a126cec9a03dbeae412e2b78" id="r_a0845f215a126cec9a03dbeae412e2b78"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a0845f215a126cec9a03dbeae412e2b78">this</a> (ResourceManager resources)</td></tr>
+<tr class="memitem:a13f05d1635ee26c0998f672e30041cdd" id="r_a13f05d1635ee26c0998f672e30041cdd"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a13f05d1635ee26c0998f672e30041cdd">this</a> (ResourceManager resources, string schemaPath)</td></tr>
+<tr class="memdesc:a13f05d1635ee26c0998f672e30041cdd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Loads the schema and every table it needs (data files, level lists, ref tables).  <br /></td></tr>
 <tr class="memitem:acefb395ff6d770c8dacc08138f1e4f22" id="r_acefb395ff6d770c8dacc08138f1e4f22"><td class="memItemLeft">override void&#160;</td><td class="memItemRight"><a class="el" href="#acefb395ff6d770c8dacc08138f1e4f22">HandleEvent</a> (SDL_Event event)</td></tr>
 <tr class="memitem:a28d55dbd572782c76215db6888f732a7" id="r_a28d55dbd572782c76215db6888f732a7"><td class="memItemLeft">override void&#160;</td><td class="memItemRight"><a class="el" href="#a28d55dbd572782c76215db6888f732a7">Input</a> ()</td></tr>
+<tr class="memdesc:a28d55dbd572782c76215db6888f732a7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Per-frame keys: Tab between tabs, arrows, Ctrl+N/D rows, Q/E/Space to change values.  <br /></td></tr>
 <tr class="memitem:a1cdc0f8a6d8e4c8638054285e4014c38" id="r_a1cdc0f8a6d8e4c8638054285e4014c38"><td class="memItemLeft">override void&#160;</td><td class="memItemRight"><a class="el" href="#a1cdc0f8a6d8e4c8638054285e4014c38">Update</a> ()</td></tr>
 <tr class="memitem:a7b48a569ae316396af8fc17b62b2592e" id="r_a7b48a569ae316396af8fc17b62b2592e"><td class="memItemLeft">override void&#160;</td><td class="memItemRight"><a class="el" href="#a7b48a569ae316396af8fc17b62b2592e">Render</a> (SDL_Renderer *renderer)</td></tr>
 </table><table class="memberdecls">
@@ -130,6 +132,7 @@ Public Member Functions</h2></td></tr>
 Public Attributes</h2></td></tr>
 <tr class="memitem:a7a900b9c2e252bf5dba61c040dd5e589" id="r_a7a900b9c2e252bf5dba61c040dd5e589"><td class="memItemLeft">JSONValue[]&#160;</td><td class="memItemRight"><a class="el" href="#a7a900b9c2e252bf5dba61c040dd5e589">mSchema</a></td></tr>
 <tr class="memitem:ab2e090da034392fcf6d93264cfeebd32" id="r_ab2e090da034392fcf6d93264cfeebd32"><td class="memItemLeft">JSONValue[][string]&#160;</td><td class="memItemRight"><a class="el" href="#ab2e090da034392fcf6d93264cfeebd32">mTables</a></td></tr>
+<tr class="memitem:ae6200d6fd3e78bd7a5947d234d01749c" id="r_ae6200d6fd3e78bd7a5947d234d01749c"><td class="memItemLeft">JSONValue&#160;</td><td class="memItemRight"><a class="el" href="#ae6200d6fd3e78bd7a5947d234d01749c">mLevel</a></td></tr>
 <tr class="memitem:a8f1c1cd9cd86ff95b0762c5fb4468f2d" id="r_a8f1c1cd9cd86ff95b0762c5fb4468f2d"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a8f1c1cd9cd86ff95b0762c5fb4468f2d">mCurrent</a></td></tr>
 <tr class="memitem:a21d1575d8bd8154bd1ebb214891c5b43" id="r_a21d1575d8bd8154bd1ebb214891c5b43"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a21d1575d8bd8154bd1ebb214891c5b43">mRow</a></td></tr>
 <tr class="memitem:a7c370c8bfd33213fcdf191097b442783" id="r_a7c370c8bfd33213fcdf191097b442783"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a7c370c8bfd33213fcdf191097b442783">mCol</a></td></tr>
@@ -139,10 +142,17 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:ae95817106a9042cf858fc8969136c0d6" id="r_ae95817106a9042cf858fc8969136c0d6"><td class="memItemLeft">string&#160;</td><td class="memItemRight"><a class="el" href="#ae95817106a9042cf858fc8969136c0d6">mStatus</a></td></tr>
 <tr class="memitem:aa4e17574d2bdc07b9f7e8587ed422fee" id="r_aa4e17574d2bdc07b9f7e8587ed422fee"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#aa4e17574d2bdc07b9f7e8587ed422fee">mStatusTimer</a></td></tr>
 <tr class="memitem:a393d093bec3b06d3b0fa1eddd29831ef" id="r_a393d093bec3b06d3b0fa1eddd29831ef"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a393d093bec3b06d3b0fa1eddd29831ef">mPick</a></td></tr>
+<tr class="memitem:ac12f0e1bf0ae2202938e11b5eb855d8a" id="r_ac12f0e1bf0ae2202938e11b5eb855d8a"><td class="memItemLeft">string[]&#160;</td><td class="memItemRight"><a class="el" href="#ac12f0e1bf0ae2202938e11b5eb855d8a">mOrder</a></td></tr>
+<tr class="memitem:af9272f19cceae490c8b8e4fb574db0cf" id="r_af9272f19cceae490c8b8e4fb574db0cf"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#af9272f19cceae490c8b8e4fb574db0cf">mPicking</a></td></tr>
+<tr class="memitem:a8f8b4ba680866ef910c0cdbb31fec451" id="r_a8f8b4ba680866ef910c0cdbb31fec451"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a8f8b4ba680866ef910c0cdbb31fec451">mBrush</a></td></tr>
+<tr class="memitem:a29ccb7e976a26cf18d42bc581005d29a" id="r_a29ccb7e976a26cf18d42bc581005d29a"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a29ccb7e976a26cf18d42bc581005d29a">mPainting</a></td></tr>
+<tr class="memitem:ad40ac864283b63df2b9debde457d6585" id="r_ad40ac864283b63df2b9debde457d6585"><td class="memItemLeft">string[][string]&#160;</td><td class="memItemRight"><a class="el" href="#ad40ac864283b63df2b9debde457d6585">mLocked</a></td></tr>
 </table>
-<a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
-<a id="a0845f215a126cec9a03dbeae412e2b78" name="a0845f215a126cec9a03dbeae412e2b78"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a0845f215a126cec9a03dbeae412e2b78">&#9670;&#160;</a></span>this()</h2>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
+<div class="textblock"><p>GUI editor for the game's JSON data, laid out by a schema file One tab per table (or level list, settings form, map, playtest, save) </p>
+</div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
+<a id="a13f05d1635ee26c0998f672e30041cdd" name="a13f05d1635ee26c0998f672e30041cdd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a13f05d1635ee26c0998f672e30041cdd">&#9670;&#160;</a></span>this()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -153,8 +163,12 @@ Public Attributes</h2></td></tr>
         <tr>
           <td class="memname">dataeditor::DataEditorScene::this </td>
           <td>(</td>
-          <td class="paramtype">ResourceManager</td>          <td class="paramname"><span class="paramname"><em>resources</em></span></td><td>)</td>
+          <td class="paramtype">ResourceManager</td>          <td class="paramname"><span class="paramname"><em>resources</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
           <td></td>
+          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>schemaPath</em></span>&#160;)</td>
         </tr>
       </table>
   </td>
@@ -163,6 +177,8 @@ Public Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>Loads the schema and every table it needs (data files, level lists, ref tables). </p>
 
 </div>
 </div>
@@ -189,6 +205,7 @@ Public Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+<p>Event-based input: typing, Enter/Esc, tile picker clicks, map painting. Separate from Input so Enter doesn't start and stop typing in the same frame. </p>
 
 </div>
 </div>
@@ -214,6 +231,8 @@ Public Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>Per-frame keys: Tab between tabs, arrows, Ctrl+N/D rows, Q/E/Space to change values. </p>
 
 </div>
 </div>
@@ -268,6 +287,20 @@ Public Attributes</h2></td></tr>
 </div>
 </div>
 <a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
+<a id="a8f8b4ba680866ef910c0cdbb31fec451" name="a8f8b4ba680866ef910c0cdbb31fec451"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8f8b4ba680866ef910c0cdbb31fec451">&#9670;&#160;</a></span>mBrush</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int dataeditor::DataEditorScene::mBrush</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="a7c370c8bfd33213fcdf191097b442783" name="a7c370c8bfd33213fcdf191097b442783"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a7c370c8bfd33213fcdf191097b442783">&#9670;&#160;</a></span>mCol</h2>
 
@@ -310,6 +343,62 @@ Public Attributes</h2></td></tr>
 
 </div>
 </div>
+<a id="ae6200d6fd3e78bd7a5947d234d01749c" name="ae6200d6fd3e78bd7a5947d234d01749c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae6200d6fd3e78bd7a5947d234d01749c">&#9670;&#160;</a></span>mLevel</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">JSONValue dataeditor::DataEditorScene::mLevel</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ad40ac864283b63df2b9debde457d6585" name="ad40ac864283b63df2b9debde457d6585"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad40ac864283b63df2b9debde457d6585">&#9670;&#160;</a></span>mLocked</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">string [][string] dataeditor::DataEditorScene::mLocked</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ac12f0e1bf0ae2202938e11b5eb855d8a" name="ac12f0e1bf0ae2202938e11b5eb855d8a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac12f0e1bf0ae2202938e11b5eb855d8a">&#9670;&#160;</a></span>mOrder</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">string [] dataeditor::DataEditorScene::mOrder</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a29ccb7e976a26cf18d42bc581005d29a" name="a29ccb7e976a26cf18d42bc581005d29a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a29ccb7e976a26cf18d42bc581005d29a">&#9670;&#160;</a></span>mPainting</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool dataeditor::DataEditorScene::mPainting</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="a393d093bec3b06d3b0fa1eddd29831ef" name="a393d093bec3b06d3b0fa1eddd29831ef"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a393d093bec3b06d3b0fa1eddd29831ef">&#9670;&#160;</a></span>mPick</h2>
 
@@ -318,6 +407,20 @@ Public Attributes</h2></td></tr>
       <table class="memname">
         <tr>
           <td class="memname">int dataeditor::DataEditorScene::mPick</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="af9272f19cceae490c8b8e4fb574db0cf" name="af9272f19cceae490c8b8e4fb574db0cf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af9272f19cceae490c8b8e4fb574db0cf">&#9670;&#160;</a></span>mPicking</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool dataeditor::DataEditorScene::mPicking</td>
         </tr>
       </table>
 </div><div class="memdoc">
