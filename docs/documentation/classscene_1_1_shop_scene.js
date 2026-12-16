@@ -1,6 +1,8 @@
 var classscene_1_1_shop_scene =
 [
     [ "this", "classscene_1_1_shop_scene.html#a894b64acc83355fa5ef7f6b941511724", null ],
+    [ "GetAnimalDescription", "classscene_1_1_shop_scene.html#a5cccae6b031319eaef447d53eac59842", null ],
+    [ "GetEntryHeight", "classscene_1_1_shop_scene.html#a4ca1fcbe6ffd41b9e9c35252697eb751", null ],
     [ "GetItemDescription", "classscene_1_1_shop_scene.html#a1bc3c6f5293f0185a5c4c2fa390d7078", null ],
     [ "GetItemHeight", "classscene_1_1_shop_scene.html#ae9297e44529a30386c860616bc2c4a6e", null ],
     [ "GetItemStamina", "classscene_1_1_shop_scene.html#a05a6cb45c9db5605e3cfa293894088cb", null ],

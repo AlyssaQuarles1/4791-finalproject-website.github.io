@@ -137,6 +137,10 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:af9697c27b846a1a2913e77a907152d75"><td class="mdescLeft">&#160;</td><td class="mdescRight">Scrolls through the items in the shop.  <br /></td></tr>
 <tr class="memitem:ae9297e44529a30386c860616bc2c4a6e" id="r_ae9297e44529a30386c860616bc2c4a6e"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#ae9297e44529a30386c860616bc2c4a6e">GetItemHeight</a> (<a class="el" href="namespacesim_1_1defs.html#ac60be73c6067c79c1ccbcf87b9a5bbdf">ItemId</a> item)</td></tr>
 <tr class="memdesc:ae9297e44529a30386c860616bc2c4a6e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the height of an item or plant's description text.  <br /></td></tr>
+<tr class="memitem:a4ca1fcbe6ffd41b9e9c35252697eb751" id="r_a4ca1fcbe6ffd41b9e9c35252697eb751"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a4ca1fcbe6ffd41b9e9c35252697eb751">GetEntryHeight</a> (<a class="el" href="structsim_1_1defs_1_1_shop_entry.html">ShopEntry</a> entry)</td></tr>
+<tr class="memdesc:a4ca1fcbe6ffd41b9e9c35252697eb751"><td class="mdescLeft">&#160;</td><td class="mdescRight">Height of a shop row - animals have one line of stats.  <br /></td></tr>
+<tr class="memitem:a5cccae6b031319eaef447d53eac59842" id="r_a5cccae6b031319eaef447d53eac59842"><td class="memItemLeft">string&#160;</td><td class="memItemRight"><a class="el" href="#a5cccae6b031319eaef447d53eac59842">GetAnimalDescription</a> (<a class="el" href="namespacesim_1_1defs.html#ae0dd2e653aa649f250688f873c329e93">AnimalId</a> species)</td></tr>
+<tr class="memdesc:a5cccae6b031319eaef447d53eac59842"><td class="mdescLeft">&#160;</td><td class="mdescRight">One line of an animal's stats for the shop.  <br /></td></tr>
 <tr class="memitem:a25da8cd302f165f18f1c95b898029c8e" id="r_a25da8cd302f165f18f1c95b898029c8e"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a25da8cd302f165f18f1c95b898029c8e">isPlant</a> (<a class="el" href="structsim_1_1defs_1_1_game_data.html">GameData</a> data, <a class="el" href="namespacesim_1_1defs.html#ac60be73c6067c79c1ccbcf87b9a5bbdf">ItemId</a> item)</td></tr>
 <tr class="memdesc:a25da8cd302f165f18f1c95b898029c8e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Determines whether an item is a plant.  <br /></td></tr>
 <tr class="memitem:aafa8a2cc82350e66a3f2f4082275970d" id="r_aafa8a2cc82350e66a3f2f4082275970d"><td class="memItemLeft">string[]&#160;</td><td class="memItemRight"><a class="el" href="#aafa8a2cc82350e66a3f2f4082275970d">GetPlantDescription</a> (<a class="el" href="namespacesim_1_1defs.html#ac60be73c6067c79c1ccbcf87b9a5bbdf">ItemId</a> item)</td></tr>
@@ -207,6 +211,60 @@ Public Attributes</h2></td></tr>
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
+<a id="a5cccae6b031319eaef447d53eac59842" name="a5cccae6b031319eaef447d53eac59842"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5cccae6b031319eaef447d53eac59842">&#9670;&#160;</a></span>GetAnimalDescription()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">string scene::ShopScene::GetAnimalDescription </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="namespacesim_1_1defs.html#ae0dd2e653aa649f250688f873c329e93">AnimalId</a></td>          <td class="paramname"><span class="paramname"><em>species</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>One line of an animal's stats for the shop. </p>
+
+</div>
+</div>
+<a id="a4ca1fcbe6ffd41b9e9c35252697eb751" name="a4ca1fcbe6ffd41b9e9c35252697eb751"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4ca1fcbe6ffd41b9e9c35252697eb751">&#9670;&#160;</a></span>GetEntryHeight()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int scene::ShopScene::GetEntryHeight </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structsim_1_1defs_1_1_shop_entry.html">ShopEntry</a></td>          <td class="paramname"><span class="paramname"><em>entry</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Height of a shop row - animals have one line of stats. </p>
+
+</div>
+</div>
 <a id="a1bc3c6f5293f0185a5c4c2fa390d7078" name="a1bc3c6f5293f0185a5c4c2fa390d7078"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a1bc3c6f5293f0185a5c4c2fa390d7078">&#9670;&#160;</a></span>GetItemDescription()</h2>
 

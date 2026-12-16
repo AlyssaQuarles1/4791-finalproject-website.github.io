@@ -1,5 +1,9 @@
 var NAVTREEINDEX7 =
 {
+"structsim_1_1rules_1_1_area_result.html#a096818099fee7bd3423f3405e130a891":[1,0,7,5,2,3],
+"structsim_1_1rules_1_1_area_result.html#a8422b874e86319a7eb64d56c03fe74d6":[0,0,12,10,2,2],
+"structsim_1_1rules_1_1_area_result.html#a8422b874e86319a7eb64d56c03fe74d6":[1,0,7,5,2,2],
+"structsim_1_1rules_1_1_area_result.html#addec86aad80097774fc557b88dac2b2c":[0,0,12,10,2,0],
 "structsim_1_1rules_1_1_area_result.html#addec86aad80097774fc557b88dac2b2c":[1,0,7,5,2,0],
 "structsim_1_1season_1_1_animal.html":[0,0,12,11,0],
 "structsim_1_1season_1_1_animal.html":[1,0,7,6,0],

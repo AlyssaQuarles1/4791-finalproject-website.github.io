@@ -60,11 +60,11 @@ var NAVTREEINDEX =
 "animals_8d.html",
 "classresourcemanager_1_1_resource_manager.html#a78f3679745c9db6fedabed315b5752a2",
 "classscene_1_1_results_scene.html#aedf4e41ace3d1add8acb8f1ba741374a",
-"functions_func.html",
-"namespacesim_1_1evening.html#ab59122ce46d8285c74cb2ed40e68dd4d",
-"namespacevec2.html#ac4fa47d0ec5c370532662cd454b22aa8",
-"structsim_1_1defs_1_1_level_def.html#a38407ae44336780b6a16d9ed5633655a",
-"structsim_1_1rules_1_1_area_result.html#addec86aad80097774fc557b88dac2b2c"
+"functions_c.html",
+"namespacesim_1_1evening.html#a6acd32fce1e2c5f798b31973a32c4d43",
+"namespacevec2.html#ab38c1ef436d7f84a553ad1562c40f1e8",
+"structsim_1_1defs_1_1_level_def.html#a320bdd558e90fd0f5b2da8fc09a1bc97",
+"structsim_1_1rules_1_1_area_result.html#a096818099fee7bd3423f3405e130a891"
 ];
 
 const SYNCONMSG = 'click to disable panel synchronization';
