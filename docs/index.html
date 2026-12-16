@@ -30,6 +30,11 @@
                 max-width: 100%;
                 height: auto;
             }
+            iframe {
+                width: 720px;
+                aspect-ratio: 16 / 9;
+                border: none;
+            }
 
         </style>
     </head>
@@ -41,10 +46,10 @@
 
         <main>  
             <h2>Gameplay</h2>
-            <video width="720" controls>
-                <source src="final_video.mp4#t=0.5" type="video/mp4">
-                Your browser can't play this video.
-            </video>
+            <iframe src="https://www.youtube.com/embed/VIDEO_ID"
+                title="Gameplay video"
+                allowfullscreen>
+            </iframe>
             <h2>Documentation</h2>
             <p>
                 <a href="documentation/index.html">
