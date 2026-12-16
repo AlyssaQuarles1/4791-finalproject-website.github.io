@@ -148,8 +148,8 @@ Variables</h2></td></tr>
 <tr class="memitem:a132adaf91795da909eb3145b36a9f839" id="r_a132adaf91795da909eb3145b36a9f839"><td class="memItemLeft">bool <a class="el" href="structplaytest_1_1evaluate_1_1_why.html">Why</a>[] ulong&#160;</td><td class="memItemRight"><a class="el" href="#a132adaf91795da909eb3145b36a9f839">first</a></td></tr>
 <tr class="memitem:a05235d4e0676b4747bcc77ee4b5723f4" id="r_a05235d4e0676b4747bcc77ee4b5723f4"><td class="memItemLeft">bool <a class="el" href="structplaytest_1_1evaluate_1_1_why.html">Why</a>[] ulong int&#160;</td><td class="memItemRight"><a class="el" href="#a05235d4e0676b4747bcc77ee4b5723f4">seeds</a></td></tr>
 <tr class="memitem:a1867f1035c8639e2d4da5dbe9beddf6b" id="r_a1867f1035c8639e2d4da5dbe9beddf6b"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a1867f1035c8639e2d4da5dbe9beddf6b">unittest</a></td></tr>
-<tr class="memitem:a1f72b5b74a300799a493bc8ff3222061" id="r_a1f72b5b74a300799a493bc8ff3222061"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#a1f72b5b74a300799a493bc8ff3222061">data</a> = LoadGameData(&quot;./assets/data&quot;)</td></tr>
-<tr class="memitem:a5b80a21159754c8cf4e394939f196a67" id="r_a5b80a21159754c8cf4e394939f196a67"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#a5b80a21159754c8cf4e394939f196a67">level</a> = LoadLevel(&quot;./assets/levels/level1.json&quot;, <a class="el" href="#a1f72b5b74a300799a493bc8ff3222061">data</a>)</td></tr>
+<tr class="memitem:a1f72b5b74a300799a493bc8ff3222061" id="r_a1f72b5b74a300799a493bc8ff3222061"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#a1f72b5b74a300799a493bc8ff3222061">data</a> = LoadGameData(TestDir)</td></tr>
+<tr class="memitem:a5b80a21159754c8cf4e394939f196a67" id="r_a5b80a21159754c8cf4e394939f196a67"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#a5b80a21159754c8cf4e394939f196a67">level</a> = LoadLevel(TestDir ~ &quot;/level.json&quot;, <a class="el" href="#a1f72b5b74a300799a493bc8ff3222061">data</a>)</td></tr>
 <tr class="memitem:ab8ec4b82f2b8d902330372d387327f30" id="r_ab8ec4b82f2b8d902330372d387327f30"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#ab8ec4b82f2b8d902330372d387327f30">a</a> = <a class="el" href="structplaytest_1_1evaluate_1_1_evaluation.html">Evaluation</a>(<a class="el" href="#a97838ee13d80c6b2597e2d5b5e3758b1">OptionEntries</a>(<a class="el" href="#a1f72b5b74a300799a493bc8ff3222061">data</a>, <a class="el" href="#a5b80a21159754c8cf4e394939f196a67">level</a>))</td></tr>
 <tr class="memitem:a6ab6c7182ac1aa092729754bd969c902" id="r_a6ab6c7182ac1aa092729754bd969c902"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#a6ab6c7182ac1aa092729754bd969c902">b</a> = <a class="el" href="structplaytest_1_1evaluate_1_1_evaluation.html">Evaluation</a>(<a class="el" href="#a97838ee13d80c6b2597e2d5b5e3758b1">OptionEntries</a>(<a class="el" href="#a1f72b5b74a300799a493bc8ff3222061">data</a>, <a class="el" href="#a5b80a21159754c8cf4e394939f196a67">level</a>))</td></tr>
 </table>
@@ -385,7 +385,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">auto playtest::evaluate::data = LoadGameData(&quot;./assets/data&quot;)</td>
+          <td class="memname">auto playtest::evaluate::data = LoadGameData(TestDir)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -413,7 +413,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">auto playtest::evaluate::level = LoadLevel(&quot;./assets/levels/level1.json&quot;, <a class="el" href="#a1f72b5b74a300799a493bc8ff3222061">data</a>)</td>
+          <td class="memname">auto playtest::evaluate::level = LoadLevel(TestDir ~ &quot;/level.json&quot;, <a class="el" href="#a1f72b5b74a300799a493bc8ff3222061">data</a>)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -476,7 +476,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <b>Initial value:</b><div class="fragment"><div class="line">{</div>
-<div class="line">    <span class="keyword">import</span> sim.load</div>
+<div class="line">    <span class="keyword">import</span> sim.load, sim.testdata</div>
 </div><!-- fragment -->
 </div>
 </div>

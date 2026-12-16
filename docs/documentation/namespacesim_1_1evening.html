@@ -116,21 +116,21 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('namespacesim_1
 Functions</h2></td></tr>
 <tr class="memitem:abc35c6a91c28c7efa402b1ee7251ae37" id="r_abc35c6a91c28c7efa402b1ee7251ae37"><td class="memItemLeft">DayReport&#160;</td><td class="memItemRight"><a class="el" href="#abc35c6a91c28c7efa402b1ee7251ae37">ResolveEvening</a> (ref Season s, in <a class="el" href="structsim_1_1defs_1_1_game_data.html">GameData</a> data, in <a class="el" href="structsim_1_1defs_1_1_level_def.html">LevelDef</a> level)</td></tr>
 <tr class="memdesc:abc35c6a91c28c7efa402b1ee7251ae37"><td class="mdescLeft">&#160;</td><td class="mdescRight">Ends the day -&gt; rain, plants, animals, evaporation, irrigation -&gt; next day weather and stamina.  <br /></td></tr>
-<tr class="memitem:a31c94ff34f2e872b9df545ae0d76b512" id="r_a31c94ff34f2e872b9df545ae0d76b512"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a31c94ff34f2e872b9df545ae0d76b512">foreach</a> (day ;0 .. data.plants[<a class="el" href="#a40d8c1bc4539227e6a997c58c62ef190">carrot</a>].growDays)</td></tr>
+<tr class="memitem:a31c94ff34f2e872b9df545ae0d76b512" id="r_a31c94ff34f2e872b9df545ae0d76b512"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a31c94ff34f2e872b9df545ae0d76b512">foreach</a> (day ;0 .. data.plants[<a class="el" href="namespacesim_1_1animals.html#acfe184e5eef6972805157a4c88dcd577">carrot</a>].growDays)</td></tr>
 <tr class="memitem:aae8e66a107479a126ee18b422d90c866" id="r_aae8e66a107479a126ee18b422d90c866"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#aae8e66a107479a126ee18b422d90c866">assert</a> (s.plant[<a class="el" href="#aec13b77fd28ebb69c46f6bdafcc35799">dry</a>]==<a class="el" href="namespacesim_1_1defs.html#a9fda4228b636d705e38556d47af3be83">noPlant</a>)</td></tr>
 <tr class="memitem:a0e60007ec192bf75f6b4cd17ba544cd4" id="r_a0e60007ec192bf75f6b4cd17ba544cd4"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a0e60007ec192bf75f6b4cd17ba544cd4">assert</a> (IsRipe(<a class="el" href="namespacesim_1_1animals.html#ad332f988da743262d8ef4de0e7c351a0">s</a>, <a class="el" href="namespacesim_1_1animals.html#a37aa23e32255343906c405f03d467979">data</a>, <a class="el" href="#a80a8568c6ebb32522f8c724d19659052">watered</a>))</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
 Variables</h2></td></tr>
 <tr class="memitem:a6168a1101e5e2f9b221ddc9ffe7ca3d8" id="r_a6168a1101e5e2f9b221ddc9ffe7ca3d8"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a6168a1101e5e2f9b221ddc9ffe7ca3d8">unittest</a></td></tr>
-<tr class="memitem:a2977ffaaf1b5849790a93ba48a9f9d91" id="r_a2977ffaaf1b5849790a93ba48a9f9d91"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#a2977ffaaf1b5849790a93ba48a9f9d91">data</a> = <a class="el" href="namespacesim_1_1load.html#a9d83ca3ea539ad9a469bb86ba8cf1d39">LoadGameData</a>(&quot;./assets/data&quot;)</td></tr>
-<tr class="memitem:ab59122ce46d8285c74cb2ed40e68dd4d" id="r_ab59122ce46d8285c74cb2ed40e68dd4d"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#ab59122ce46d8285c74cb2ed40e68dd4d">level</a> = <a class="el" href="namespacesim_1_1load.html#a2b05b312feb800296e1a70956f7a0c59">LoadLevel</a>(&quot;./assets/levels/level1.json&quot;, <a class="el" href="namespacesim_1_1animals.html#a37aa23e32255343906c405f03d467979">data</a>)</td></tr>
+<tr class="memitem:a2977ffaaf1b5849790a93ba48a9f9d91" id="r_a2977ffaaf1b5849790a93ba48a9f9d91"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#a2977ffaaf1b5849790a93ba48a9f9d91">data</a> = <a class="el" href="namespacesim_1_1load.html#a9d83ca3ea539ad9a469bb86ba8cf1d39">LoadGameData</a>(TestDir)</td></tr>
+<tr class="memitem:ab59122ce46d8285c74cb2ed40e68dd4d" id="r_ab59122ce46d8285c74cb2ed40e68dd4d"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#ab59122ce46d8285c74cb2ed40e68dd4d">level</a> = <a class="el" href="namespacesim_1_1load.html#a2b05b312feb800296e1a70956f7a0c59">LoadLevel</a>(TestDir ~ &quot;/level.json&quot;, <a class="el" href="namespacesim_1_1animals.html#a37aa23e32255343906c405f03d467979">data</a>)</td></tr>
 <tr class="memitem:a6acd32fce1e2c5f798b31973a32c4d43" id="r_a6acd32fce1e2c5f798b31973a32c4d43"><td class="memItemLeft">level.&#160;</td><td class="memItemRight"><a class="el" href="#a6acd32fce1e2c5f798b31973a32c4d43">rainChance</a> = 0</td></tr>
 <tr class="memitem:a26e11daecc2d5bfa127c781eab51992e" id="r_a26e11daecc2d5bfa127c781eab51992e"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#a26e11daecc2d5bfa127c781eab51992e">s</a> = NewSeason(<a class="el" href="namespacesim_1_1animals.html#a37aa23e32255343906c405f03d467979">data</a>, <a class="el" href="namespacesim_1_1animals.html#a8fa6e4532d3e0308fc9f3221cbefcb49">level</a>, 1)</td></tr>
 <tr class="memitem:a40d8c1bc4539227e6a997c58c62ef190" id="r_a40d8c1bc4539227e6a997c58c62ef190"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#a40d8c1bc4539227e6a997c58c62ef190">carrot</a> = <a class="el" href="namespacesim_1_1load.html#a7df05e84dd73007b64847fb96b5b17b0">cast</a>(<a class="el" href="namespacesim_1_1defs.html#ab458fe50cf08cee9b63cffe2e19ede36">PlantId</a>) data.plants.countUntil!(p =&gt; p.name == &quot;carrot&quot;)</td></tr>
 <tr class="memitem:aec13b77fd28ebb69c46f6bdafcc35799" id="r_aec13b77fd28ebb69c46f6bdafcc35799"><td class="memItemLeft">size_t&#160;</td><td class="memItemRight"><a class="el" href="#aec13b77fd28ebb69c46f6bdafcc35799">dry</a> = 4 * s.width + 4</td></tr>
 <tr class="memitem:a80a8568c6ebb32522f8c724d19659052" id="r_a80a8568c6ebb32522f8c724d19659052"><td class="memItemLeft">size_t&#160;</td><td class="memItemRight"><a class="el" href="#a80a8568c6ebb32522f8c724d19659052">watered</a> = 4 * s.width + 5</td></tr>
-<tr class="memitem:aa8eb57c27c1b59c868841b0c30fa2197" id="r_aa8eb57c27c1b59c868841b0c30fa2197"><td class="memItemLeft">s.&#160;</td><td class="memItemRight"><a class="el" href="#aa8eb57c27c1b59c868841b0c30fa2197">plant</a> [<a class="el" href="#aec13b77fd28ebb69c46f6bdafcc35799">dry</a>] = <a class="el" href="#a40d8c1bc4539227e6a997c58c62ef190">carrot</a></td></tr>
+<tr class="memitem:aa8eb57c27c1b59c868841b0c30fa2197" id="r_aa8eb57c27c1b59c868841b0c30fa2197"><td class="memItemLeft">s.&#160;</td><td class="memItemRight"><a class="el" href="#aa8eb57c27c1b59c868841b0c30fa2197">plant</a> [<a class="el" href="#aec13b77fd28ebb69c46f6bdafcc35799">dry</a>] = <a class="el" href="namespacesim_1_1animals.html#acfe184e5eef6972805157a4c88dcd577">carrot</a></td></tr>
 <tr class="memitem:ad5982acf12bad88a0ee9b35516232197" id="r_ad5982acf12bad88a0ee9b35516232197"><td class="memItemLeft">s.&#160;</td><td class="memItemRight"><a class="el" href="#ad5982acf12bad88a0ee9b35516232197">plantCount</a> [<a class="el" href="#aec13b77fd28ebb69c46f6bdafcc35799">dry</a>] = 1</td></tr>
 </table>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
@@ -221,7 +221,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">auto sim::evening::carrot = <a class="el" href="namespacesim_1_1load.html#a7df05e84dd73007b64847fb96b5b17b0">cast</a>(<a class="el" href="namespacesim_1_1defs.html#ab458fe50cf08cee9b63cffe2e19ede36">PlantId</a>) data.plants.countUntil!(p =&gt; p.name == &quot;carrot&quot;)</td>
+          <td class="memname">auto <a class="el" href="namespacesim_1_1animals.html#acfe184e5eef6972805157a4c88dcd577">sim::evening::carrot</a> = <a class="el" href="namespacesim_1_1load.html#a7df05e84dd73007b64847fb96b5b17b0">cast</a>(<a class="el" href="namespacesim_1_1defs.html#ab458fe50cf08cee9b63cffe2e19ede36">PlantId</a>) data.plants.countUntil!(p =&gt; p.name == &quot;carrot&quot;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -235,7 +235,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">auto <a class="el" href="namespacesim_1_1animals.html#a37aa23e32255343906c405f03d467979">sim::evening::data</a> = <a class="el" href="namespacesim_1_1load.html#a9d83ca3ea539ad9a469bb86ba8cf1d39">LoadGameData</a>(&quot;./assets/data&quot;)</td>
+          <td class="memname">auto <a class="el" href="namespacesim_1_1animals.html#a37aa23e32255343906c405f03d467979">sim::evening::data</a> = <a class="el" href="namespacesim_1_1load.html#a9d83ca3ea539ad9a469bb86ba8cf1d39">LoadGameData</a>(TestDir)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -263,7 +263,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">auto <a class="el" href="namespacesim_1_1animals.html#a8fa6e4532d3e0308fc9f3221cbefcb49">sim::evening::level</a> = <a class="el" href="namespacesim_1_1load.html#a2b05b312feb800296e1a70956f7a0c59">LoadLevel</a>(&quot;./assets/levels/level1.json&quot;, <a class="el" href="namespacesim_1_1animals.html#a37aa23e32255343906c405f03d467979">data</a>)</td>
+          <td class="memname">auto <a class="el" href="namespacesim_1_1animals.html#a8fa6e4532d3e0308fc9f3221cbefcb49">sim::evening::level</a> = <a class="el" href="namespacesim_1_1load.html#a2b05b312feb800296e1a70956f7a0c59">LoadLevel</a>(TestDir ~ &quot;/level.json&quot;, <a class="el" href="namespacesim_1_1animals.html#a37aa23e32255343906c405f03d467979">data</a>)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -277,7 +277,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespacesim_1_1animals.html#ad332f988da743262d8ef4de0e7c351a0">s</a> <a class="el" href="namespacesim_1_1defs.html#a1a6704bd19aab7297119df704270b77ea77e99680dfa86186d6ce8399de9d51f9">sim::evening::plant</a> = <a class="el" href="#a40d8c1bc4539227e6a997c58c62ef190">carrot</a></td>
+          <td class="memname"><a class="el" href="namespacesim_1_1animals.html#ad332f988da743262d8ef4de0e7c351a0">s</a> <a class="el" href="namespacesim_1_1defs.html#a1a6704bd19aab7297119df704270b77ea77e99680dfa86186d6ce8399de9d51f9">sim::evening::plant</a> = <a class="el" href="namespacesim_1_1animals.html#acfe184e5eef6972805157a4c88dcd577">carrot</a></td>
         </tr>
       </table>
 </div><div class="memdoc">

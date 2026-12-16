@@ -139,6 +139,7 @@ Functions</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
 Variables</h2></td></tr>
 <tr class="memitem:ad46248ae00ede3fe836e3cd167650a0e" id="r_ad46248ae00ede3fe836e3cd167650a0e"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#ad46248ae00ede3fe836e3cd167650a0e">unittest</a></td></tr>
+<tr class="memitem:a62f0fc4a196a3c28808b36256e1772e0" id="r_a62f0fc4a196a3c28808b36256e1772e0"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#a62f0fc4a196a3c28808b36256e1772e0">game</a> = new Game(TestDir, TestDir ~ &quot;/level.json&quot;, 5)</td></tr>
 <tr class="memitem:a996198623f370d60e0616bffc733daec" id="r_a996198623f370d60e0616bffc733daec"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#a996198623f370d60e0616bffc733daec">rake</a> = cast(<a class="el" href="namespacesim_1_1defs.html#ac60be73c6067c79c1ccbcf87b9a5bbdf">ItemId</a>) game.data.items.countUntil!(i =&gt; i.name == &quot;rake&quot;)</td></tr>
 <tr class="memitem:aee918cd991a8b12242937e5109ef42a2" id="r_aee918cd991a8b12242937e5109ef42a2"><td class="memItemLeft">string&#160;</td><td class="memItemRight"><a class="el" href="#aee918cd991a8b12242937e5109ef42a2">path</a> = buildPath(tempDir, &quot;farm_replay_test.json&quot;)</td></tr>
 <tr class="memitem:a418237eed7c5c53a850e38bdb77c04cb" id="r_a418237eed7c5c53a850e38bdb77c04cb"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#a418237eed7c5c53a850e38bdb77c04cb">r</a> = <a class="el" href="#aaea042edf49b54fbf81c127b38b59386">ReadReplay</a>(<a class="el" href="#aee918cd991a8b12242937e5109ef42a2">path</a>)</td></tr>
@@ -359,6 +360,20 @@ Variables</h2></td></tr>
 </div>
 </div>
 <a name="doc-var-members" id="doc-var-members"></a><h2 id="header-doc-var-members" class="groupheader">Variable Documentation</h2>
+<a id="a62f0fc4a196a3c28808b36256e1772e0" name="a62f0fc4a196a3c28808b36256e1772e0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a62f0fc4a196a3c28808b36256e1772e0">&#9670;&#160;</a></span>game</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto <a class="el" href="namespacesim_1_1game.html">sim::replay::game</a> = new Game(TestDir, TestDir ~ &quot;/level.json&quot;, 5)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="aee918cd991a8b12242937e5109ef42a2" name="aee918cd991a8b12242937e5109ef42a2"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aee918cd991a8b12242937e5109ef42a2">&#9670;&#160;</a></span>path</h2>
 
@@ -427,8 +442,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <b>Initial value:</b><div class="fragment"><div class="line">{</div>
-<div class="line">    <span class="keyword">auto</span> <a class="code hl_namespace" href="namespacesim_1_1game.html">game</a> = <span class="keyword">new</span> Game(<span class="stringliteral">&quot;./assets/data&quot;</span>, <span class="stringliteral">&quot;./assets/levels/level1.json&quot;</span>, 5)</div>
-<div class="ttc" id="anamespacesim_1_1game_html"><div class="ttname"><a href="namespacesim_1_1game.html">sim::game</a></div><div class="ttdef"><b>Definition</b> game.d:1</div></div>
+<div class="line">    <span class="keyword">import</span> sim.testdata</div>
 </div><!-- fragment -->
 </div>
 </div>

@@ -11,5 +11,6 @@ var dir_28a537e8016a141c344b41fecedb56b8 =
     [ "raid.d", "raid_8d.html", "raid_8d" ],
     [ "replay.d", "replay_8d.html", "replay_8d" ],
     [ "rules.d", "rules_8d.html", "rules_8d" ],
-    [ "season.d", "season_8d.html", "season_8d" ]
+    [ "season.d", "season_8d.html", "season_8d" ],
+    [ "testdata.d", "testdata_8d.html", "testdata_8d" ]
 ];

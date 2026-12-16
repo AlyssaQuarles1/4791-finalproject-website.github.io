@@ -129,8 +129,8 @@ Functions</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
 Variables</h2></td></tr>
 <tr class="memitem:a2bd0d857c8ff7070b6244722f9f4a335" id="r_a2bd0d857c8ff7070b6244722f9f4a335"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a2bd0d857c8ff7070b6244722f9f4a335">unittest</a></td></tr>
-<tr class="memitem:ac377966ff549c23292e779f276d4e7ee" id="r_ac377966ff549c23292e779f276d4e7ee"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#ac377966ff549c23292e779f276d4e7ee">data</a> = LoadGameData(&quot;./assets/data&quot;)</td></tr>
-<tr class="memitem:ab242caafe3b9a277aa10b82f51e6accb" id="r_ab242caafe3b9a277aa10b82f51e6accb"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#ab242caafe3b9a277aa10b82f51e6accb">level</a> = LoadLevel(&quot;./assets/levels/level1.json&quot;, <a class="el" href="#ac377966ff549c23292e779f276d4e7ee">data</a>)</td></tr>
+<tr class="memitem:ac377966ff549c23292e779f276d4e7ee" id="r_ac377966ff549c23292e779f276d4e7ee"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#ac377966ff549c23292e779f276d4e7ee">data</a> = LoadGameData(TestDir)</td></tr>
+<tr class="memitem:ab242caafe3b9a277aa10b82f51e6accb" id="r_ab242caafe3b9a277aa10b82f51e6accb"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#ab242caafe3b9a277aa10b82f51e6accb">level</a> = LoadLevel(TestDir ~ &quot;/level.json&quot;, <a class="el" href="#ac377966ff549c23292e779f276d4e7ee">data</a>)</td></tr>
 <tr class="memitem:a81b451e13a1375291dec39adbadc3dd4" id="r_a81b451e13a1375291dec39adbadc3dd4"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#a81b451e13a1375291dec39adbadc3dd4">game</a> = <a class="el" href="#a0f6accceb8f220e8f4ba140164fc6c60">PlaySeason</a>(<a class="el" href="#ac377966ff549c23292e779f276d4e7ee">data</a>, <a class="el" href="#ab242caafe3b9a277aa10b82f51e6accb">level</a>, 1, new <a class="el" href="classplaytest_1_1bots_1_1_idle_bot.html">IdleBot</a>)</td></tr>
 </table>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
@@ -209,7 +209,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">auto playtest::bots::data = LoadGameData(&quot;./assets/data&quot;)</td>
+          <td class="memname">auto playtest::bots::data = LoadGameData(TestDir)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -237,7 +237,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">auto playtest::bots::level = LoadLevel(&quot;./assets/levels/level1.json&quot;, <a class="el" href="#ac377966ff549c23292e779f276d4e7ee">data</a>)</td>
+          <td class="memname">auto playtest::bots::level = LoadLevel(TestDir ~ &quot;/level.json&quot;, <a class="el" href="#ac377966ff549c23292e779f276d4e7ee">data</a>)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -256,7 +256,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <b>Initial value:</b><div class="fragment"><div class="line">{</div>
-<div class="line">    <span class="keyword">import</span> sim.load, sim.season</div>
+<div class="line">    <span class="keyword">import</span> sim.load, sim.season, sim.testdata</div>
 </div><!-- fragment -->
 </div>
 </div>

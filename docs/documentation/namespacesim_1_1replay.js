@@ -12,6 +12,7 @@ var namespacesim_1_1replay =
     [ "while", "namespacesim_1_1replay.html#a62a94cb77104d4ef1634a845503402f4", null ],
     [ "WriteReplay", "namespacesim_1_1replay.html#afc861e53e9b6bde579b1b438ac287cd9", null ],
     [ "WriteReplay", "namespacesim_1_1replay.html#a5405c0918fa6c00fb72acb87feaeebee", null ],
+    [ "game", "namespacesim_1_1replay.html#a62f0fc4a196a3c28808b36256e1772e0", null ],
     [ "path", "namespacesim_1_1replay.html#aee918cd991a8b12242937e5109ef42a2", null ],
     [ "r", "namespacesim_1_1replay.html#a418237eed7c5c53a850e38bdb77c04cb", null ],
     [ "rake", "namespacesim_1_1replay.html#a996198623f370d60e0616bffc733daec", null ],

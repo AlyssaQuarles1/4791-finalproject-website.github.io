@@ -131,8 +131,8 @@ Functions</h2></td></tr>
 Variables</h2></td></tr>
 <tr class="memitem:a9d0a50a4e2d0c8d7ae9e7375bf90032b" id="r_a9d0a50a4e2d0c8d7ae9e7375bf90032b"><td class="memItemLeft">enum <a class="el" href="namespacesim_1_1defs.html#ac60be73c6067c79c1ccbcf87b9a5bbdf">ItemId</a>&#160;</td><td class="memItemRight"><a class="el" href="#a9d0a50a4e2d0c8d7ae9e7375bf90032b">none</a> = ItemId.max</td></tr>
 <tr class="memitem:a440ceed05858932c90eba0c0e2d6d96d" id="r_a440ceed05858932c90eba0c0e2d6d96d"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a440ceed05858932c90eba0c0e2d6d96d">unittest</a></td></tr>
-<tr class="memitem:a79bc9634953d3064ae883344f81be178" id="r_a79bc9634953d3064ae883344f81be178"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#a79bc9634953d3064ae883344f81be178">data</a> = LoadGameData(&quot;./assets/data&quot;)</td></tr>
-<tr class="memitem:ad1b5ddfe21abc14a857e3d8a092eb5bd" id="r_ad1b5ddfe21abc14a857e3d8a092eb5bd"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#ad1b5ddfe21abc14a857e3d8a092eb5bd">level</a> = LoadLevel(&quot;./assets/levels/level1.json&quot;, <a class="el" href="namespaceplaytest_1_1bots.html#ac377966ff549c23292e779f276d4e7ee">data</a>)</td></tr>
+<tr class="memitem:a79bc9634953d3064ae883344f81be178" id="r_a79bc9634953d3064ae883344f81be178"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#a79bc9634953d3064ae883344f81be178">data</a> = LoadGameData(TestDir)</td></tr>
+<tr class="memitem:ad1b5ddfe21abc14a857e3d8a092eb5bd" id="r_ad1b5ddfe21abc14a857e3d8a092eb5bd"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#ad1b5ddfe21abc14a857e3d8a092eb5bd">level</a> = LoadLevel(TestDir ~ &quot;/level.json&quot;, <a class="el" href="namespaceplaytest_1_1bots.html#ac377966ff549c23292e779f276d4e7ee">data</a>)</td></tr>
 </table>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
 <a id="aeae392c5f34805c75c4509ccd367e1a4" name="aeae392c5f34805c75c4509ccd367e1a4"></a>
@@ -221,7 +221,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">auto <a class="el" href="namespaceplaytest_1_1bots.html#ac377966ff549c23292e779f276d4e7ee">playtest::farmer::data</a> = LoadGameData(&quot;./assets/data&quot;)</td>
+          <td class="memname">auto <a class="el" href="namespaceplaytest_1_1bots.html#ac377966ff549c23292e779f276d4e7ee">playtest::farmer::data</a> = LoadGameData(TestDir)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -235,7 +235,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">auto <a class="el" href="namespaceplaytest_1_1bots.html#ab242caafe3b9a277aa10b82f51e6accb">playtest::farmer::level</a> = LoadLevel(&quot;./assets/levels/level1.json&quot;, <a class="el" href="namespaceplaytest_1_1bots.html#ac377966ff549c23292e779f276d4e7ee">data</a>)</td>
+          <td class="memname">auto <a class="el" href="namespaceplaytest_1_1bots.html#ab242caafe3b9a277aa10b82f51e6accb">playtest::farmer::level</a> = LoadLevel(TestDir ~ &quot;/level.json&quot;, <a class="el" href="namespaceplaytest_1_1bots.html#ac377966ff549c23292e779f276d4e7ee">data</a>)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -268,7 +268,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <b>Initial value:</b><div class="fragment"><div class="line">{</div>
-<div class="line">    <span class="keyword">import</span> sim.load</div>
+<div class="line">    <span class="keyword">import</span> sim.load, sim.testdata</div>
 </div><!-- fragment -->
 </div>
 </div>

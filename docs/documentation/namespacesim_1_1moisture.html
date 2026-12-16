@@ -128,8 +128,8 @@ Functions</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
 Variables</h2></td></tr>
 <tr class="memitem:a7ae03cb66f1a0aef0d858ee548ae9dbb" id="r_a7ae03cb66f1a0aef0d858ee548ae9dbb"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a7ae03cb66f1a0aef0d858ee548ae9dbb">unittest</a></td></tr>
-<tr class="memitem:aea8ed623ed6313cf8f5709177b29c96d" id="r_aea8ed623ed6313cf8f5709177b29c96d"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#aea8ed623ed6313cf8f5709177b29c96d">data</a> = LoadGameData(&quot;./assets/data&quot;)</td></tr>
-<tr class="memitem:a7df8342c69a1faa6ac213a2a707d2923" id="r_a7df8342c69a1faa6ac213a2a707d2923"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#a7df8342c69a1faa6ac213a2a707d2923">level</a> = LoadLevel(&quot;./assets/levels/level1.json&quot;, <a class="el" href="#aea8ed623ed6313cf8f5709177b29c96d">data</a>)</td></tr>
+<tr class="memitem:aea8ed623ed6313cf8f5709177b29c96d" id="r_aea8ed623ed6313cf8f5709177b29c96d"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#aea8ed623ed6313cf8f5709177b29c96d">data</a> = LoadGameData(TestDir)</td></tr>
+<tr class="memitem:a7df8342c69a1faa6ac213a2a707d2923" id="r_a7df8342c69a1faa6ac213a2a707d2923"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#a7df8342c69a1faa6ac213a2a707d2923">level</a> = LoadLevel(TestDir ~ &quot;/level.json&quot;, <a class="el" href="#aea8ed623ed6313cf8f5709177b29c96d">data</a>)</td></tr>
 <tr class="memitem:a55db1c26700d97a648696cfc99b4e199" id="r_a55db1c26700d97a648696cfc99b4e199"><td class="memItemLeft">level.&#160;</td><td class="memItemRight"><a class="el" href="#a55db1c26700d97a648696cfc99b4e199">irrigation</a> = 70</td></tr>
 <tr class="memitem:a5813ca5bd2d4dd8cd598b662d9b87720" id="r_a5813ca5bd2d4dd8cd598b662d9b87720"><td class="memItemLeft">level.&#160;</td><td class="memItemRight"><a class="el" href="#a5813ca5bd2d4dd8cd598b662d9b87720">irrigationDrop</a> = 20</td></tr>
 <tr class="memitem:a22926ffe518ecb1c72b8910007bcf74c" id="r_a22926ffe518ecb1c72b8910007bcf74c"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#a22926ffe518ecb1c72b8910007bcf74c">s</a> = NewSeason(<a class="el" href="#aea8ed623ed6313cf8f5709177b29c96d">data</a>, <a class="el" href="#a7df8342c69a1faa6ac213a2a707d2923">level</a>, 1)</td></tr>
@@ -285,7 +285,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">auto sim::moisture::data = LoadGameData(&quot;./assets/data&quot;)</td>
+          <td class="memname">auto sim::moisture::data = LoadGameData(TestDir)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -327,7 +327,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">auto sim::moisture::level = LoadLevel(&quot;./assets/levels/level1.json&quot;, <a class="el" href="#aea8ed623ed6313cf8f5709177b29c96d">data</a>)</td>
+          <td class="memname">auto sim::moisture::level = LoadLevel(TestDir ~ &quot;/level.json&quot;, <a class="el" href="#aea8ed623ed6313cf8f5709177b29c96d">data</a>)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -388,7 +388,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <b>Initial value:</b><div class="fragment"><div class="line">{</div>
-<div class="line">    <span class="keyword">import</span> sim.load</div>
+<div class="line">    <span class="keyword">import</span> sim.load, sim.testdata</div>
 </div><!-- fragment -->
 </div>
 </div>

@@ -64,8 +64,8 @@ var namespaces_dup =
         [ "foreach", "namespacesim_1_1animals.html#a7c042f86ba032fea0f0e03cf7b857c34", null ],
         [ "UpdateAnimals", "namespacesim_1_1animals.html#a6b5aff9fcefac10229242131d62bea99", null ],
         [ "animals", "namespacesim_1_1animals.html#ad7797a54f5af908c368c67568e26f8d9", null ],
+        [ "carrot", "namespacesim_1_1animals.html#acfe184e5eef6972805157a4c88dcd577", null ],
         [ "chicken", "namespacesim_1_1animals.html#a57abf7f0811ef363998dfe6cff0b9684", null ],
-        [ "corn", "namespacesim_1_1animals.html#a2af70c7a5d4b6706422800e566b21cb8", null ],
         [ "data", "namespacesim_1_1animals.html#a37aa23e32255343906c405f03d467979", null ],
         [ "level", "namespacesim_1_1animals.html#a8fa6e4532d3e0308fc9f3221cbefcb49", null ],
         [ "s", "namespacesim_1_1animals.html#ad332f988da743262d8ef4de0e7c351a0", null ],
@@ -104,6 +104,7 @@ var namespaces_dup =
         [ "enforce", "namespacesim_1_1load.html#ac1d7383646c9f2e52b2e73243294f41a", null ],
         [ "LoadGameData", "namespacesim_1_1load.html#a9d83ca3ea539ad9a469bb86ba8cf1d39", null ],
         [ "LoadLevel", "namespacesim_1_1load.html#a2b05b312feb800296e1a70956f7a0c59", null ],
+        [ "data", "namespacesim_1_1load.html#ad24d465e159e1a5c934f2a6c7f4f7b6a", null ],
         [ "level", "namespacesim_1_1load.html#a05d2a4f8b88b41a7409cce1ad8967da9", null ],
         [ "name", "namespacesim_1_1load.html#a2a887f58ec86d4cced7682732fd8fb01", null ],
         [ "unittest", "namespacesim_1_1load.html#aa01a6af3bc7d20fa4227dda7921510df", null ]
@@ -127,7 +128,10 @@ var namespaces_dup =
       [ "raid", "namespacesim_1_1raid.html", "namespacesim_1_1raid" ],
       [ "replay", "namespacesim_1_1replay.html", "namespacesim_1_1replay" ],
       [ "rules", "namespacesim_1_1rules.html", "namespacesim_1_1rules" ],
-      [ "season", "namespacesim_1_1season.html", "namespacesim_1_1season" ]
+      [ "season", "namespacesim_1_1season.html", "namespacesim_1_1season" ],
+      [ "testdata", "namespacesim_1_1testdata.html", [
+        [ "TestDir", "namespacesim_1_1testdata.html#a4f384b7d42e2a5b73a086137b498ebd7", null ]
+      ] ]
     ] ],
     [ "state", "namespacestate.html", [
       [ "Input", "namespacestate.html#afcfb16a0fdc0862c076e8a1a97b40c0f", null ],
@@ -136,39 +140,6 @@ var namespaces_dup =
       [ "mMachine", "namespacestate.html#ab050f4209927599b75f4ec49e022c886", null ],
       [ "mOwner", "namespacestate.html#ad23bd2c7104487e61e935dddff611e75", null ],
       [ "mState", "namespacestate.html#adbf2af0b815ebfb5aa1b0d2d36cbd272", null ]
-    ] ],
-    [ "tileeditor", "namespacetileeditor.html", [
-      [ "AdvanceFrame", "namespacetileeditor.html#a6f0702365517bbf299116a080e8629aa", null ],
-      [ "for", "namespacetileeditor.html#a2eddfadac73ce8eadd7997ce465797a8", null ],
-      [ "if", "namespacetileeditor.html#a32c42073d32f051b61b9da20057136c7", null ],
-      [ "if", "namespacetileeditor.html#a187508398691f381ea80c5d9fdea1d34", null ],
-      [ "if", "namespacetileeditor.html#afc3b68d7c310f4fefa9ff306be51bd15", null ],
-      [ "if", "namespacetileeditor.html#a6ff2a517055a4abfa8702a5a712cd213", null ],
-      [ "Input", "namespacetileeditor.html#af532a7261283448e60a7128f3829583e", null ],
-      [ "Render", "namespacetileeditor.html#a2aa1450ea69ed85485cdf44aa7e5efe0", null ],
-      [ "RunLoop", "namespacetileeditor.html#a62983d7d657bacb8e0d7dae55939e21d", null ],
-      [ "SDL_DestroySurface", "namespacetileeditor.html#a87b888b2162afd9a1f7dcdca5bd00ac0", null ],
-      [ "Update", "namespacetileeditor.html#a8f11d71117972cd119fb925c975f2611", null ],
-      [ "~this", "namespacetileeditor.html#a7e5e06a37717bb02be4562ad63bb1dd3", null ],
-      [ "filepath", "namespacetileeditor.html#a76989b2b4b142a7666aa8c7b6a2076de", null ],
-      [ "mMapHeight", "namespacetileeditor.html#a9954b907948a12e9e82a9799279f0421", null ],
-      [ "mMapWidth", "namespacetileeditor.html#ab5741a03550c6ced8e753a9dcbcdb90c", null ],
-      [ "mNumTilesX", "namespacetileeditor.html#a7749746345f2e954ce1b626c0c95b511", null ],
-      [ "mNumTilesY", "namespacetileeditor.html#a31ab1ef4a4898f0cbc09dfbd7dfbf9a4", null ],
-      [ "mRenderer", "namespacetileeditor.html#a64ebf63c2a5391b3e370eca344adf3f8", null ],
-      [ "mRoot", "namespacetileeditor.html#ab0fed76b625e8ee1797ffc7e24e064ed", null ],
-      [ "mTexture", "namespacetileeditor.html#a360a2451626727a4e7ad916919f1d5e1", null ],
-      [ "mTileDim", "namespacetileeditor.html#a6622a796ce99d94c91d270e4667cb6c6", null ],
-      [ "mTileGap", "namespacetileeditor.html#ac2bf21243896d80f28e462d565e99a0e", null ],
-      [ "mTileMap", "namespacetileeditor.html#a162784afa83e14b4b8dc023a24124f50", null ],
-      [ "mTiles", "namespacetileeditor.html#abad2f4d4723670e3e2b9a650ad4d2252", null ],
-      [ "mTileSet", "namespacetileeditor.html#ac0072d16d02f815b8a9f5bdd8de0ad4a", null ],
-      [ "mTileSize", "namespacetileeditor.html#a70b2d7a37b7c98c6dd9fe7a910b675f3", null ],
-      [ "mZoomFactor", "namespacetileeditor.html#af3126e52c66c3ebc754881df7486037e", null ],
-      [ "setTiles", "namespacetileeditor.html#a370b62b59609240950a4266d65cc7d8e", null ],
-      [ "texture", "namespacetileeditor.html#a6943c9297b8fb4ba1f2a5e5c1efdfb6d", null ],
-      [ "tiles", "namespacetileeditor.html#ad5ea90fc0bfb22dd2cca0a52bb5bec52", null ],
-      [ "tileset", "namespacetileeditor.html#a9a6310ab41688c1dc72e4735419e4b57", null ]
     ] ],
     [ "vec2", "namespacevec2.html", [
       [ "__traits", "namespacevec2.html#a27c5cb1813e06d29723122f898b76fa6", null ],

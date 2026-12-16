@@ -46,11 +46,7 @@ var NAVTREE =
       ] ]
     ] ],
     [ "Files", "files.html", [
-      [ "File List", "files.html", "files_dup" ],
-      [ "File Members", "globals.html", [
-        [ "All", "globals.html", null ],
-        [ "Functions", "globals_func.html", null ]
-      ] ]
+      [ "File List", "files.html", "files_dup" ]
     ] ]
   ] ]
 ];
@@ -60,11 +56,11 @@ var NAVTREEINDEX =
 "animals_8d.html",
 "classresourcemanager_1_1_resource_manager.html#a78f3679745c9db6fedabed315b5752a2",
 "classscene_1_1_results_scene.html#aedf4e41ace3d1add8acb8f1ba741374a",
-"functions_c.html",
-"namespacesim_1_1evening.html#a6acd32fce1e2c5f798b31973a32c4d43",
-"namespacevec2.html#ab38c1ef436d7f84a553ad1562c40f1e8",
-"structsim_1_1defs_1_1_level_def.html#a320bdd558e90fd0f5b2da8fc09a1bc97",
-"structsim_1_1rules_1_1_area_result.html#a096818099fee7bd3423f3405e130a891"
+"functions_e.html",
+"namespacesim_1_1evening.html#ab59122ce46d8285c74cb2ed40e68dd4d",
+"structplaytest_1_1evaluate_1_1_entry.html",
+"structsim_1_1defs_1_1_level_def.html#a9ed49a16bcb9a0dd9ad2c6599b2ed6df",
+"structsim_1_1season_1_1_day_report.html#acb713f37a2e40bb357b65052ff35e434"
 ];
 
 const SYNCONMSG = 'click to disable panel synchronization';

@@ -164,17 +164,18 @@ Functions</h2></td></tr>
 <tr class="memdesc:a6a3a3aa62321c5a99715f4801cec330c"><td class="mdescLeft">&#160;</td><td class="mdescRight">FNV-1a hash of the whole season (for replay checks and playbacks(TODO)).  <br /></td></tr>
 <tr class="memitem:ab25eb9297484ea605c4aa173e58da340" id="r_ab25eb9297484ea605c4aa173e58da340"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#ab25eb9297484ea605c4aa173e58da340">assert</a> (s.Buy(<a class="el" href="#a34af5e8137396627f278ffbf9da57129">data</a>, <a class="el" href="#a03f629c00c7e2a3b857ebd4c3a992ef7">level</a>, 0))</td></tr>
 <tr class="memitem:a5ae323e47a2bba37fcfc440a798a370e" id="r_a5ae323e47a2bba37fcfc440a798a370e"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a5ae323e47a2bba37fcfc440a798a370e">assert</a> (s.money==money - level.shop[0].price)</td></tr>
-<tr class="memitem:a77982ed9e76bca2441c961024f6c84be" id="r_a77982ed9e76bca2441c961024f6c84be"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a77982ed9e76bca2441c961024f6c84be">assert</a> (s.items[level.shop[0].id]==7)</td></tr>
+<tr class="memitem:abb568d4ab124fe08ea1afb1fb5d66466" id="r_abb568d4ab124fe08ea1afb1fb5d66466"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#abb568d4ab124fe08ea1afb1fb5d66466">assert</a> (s.items[level.shop[0].id]==<a class="el" href="#a948f259d0d227ebd67c1164ba00a27a0">count</a>+1)</td></tr>
 <tr class="memitem:a01bab9d9a40e8e57f2f65d124f4a3bde" id="r_a01bab9d9a40e8e57f2f65d124f4a3bde"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a01bab9d9a40e8e57f2f65d124f4a3bde">assert</a> (chances[0]+chances[1]+chances[2] &gt; 0.999 &amp;&amp;chances[s.weather] &gt; <a class="el" href="#a2137f24fbc41a059b653e5a1b1d94561">Chance</a>(<a class="el" href="#a03f629c00c7e2a3b857ebd4c3a992ef7">level</a>, s.weather))</td></tr>
 <tr class="memitem:a3135a94dbb3052610d1b1e3743643b0e" id="r_a3135a94dbb3052610d1b1e3743643b0e"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a3135a94dbb3052610d1b1e3743643b0e">foreach</a> (day ;0 .. 20) s.weather</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
 Variables</h2></td></tr>
 <tr class="memitem:a02928c4312799335a51fbb440586768e" id="r_a02928c4312799335a51fbb440586768e"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a02928c4312799335a51fbb440586768e">unittest</a></td></tr>
-<tr class="memitem:a34af5e8137396627f278ffbf9da57129" id="r_a34af5e8137396627f278ffbf9da57129"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#a34af5e8137396627f278ffbf9da57129">data</a> = LoadGameData(&quot;./assets/data&quot;)</td></tr>
-<tr class="memitem:a03f629c00c7e2a3b857ebd4c3a992ef7" id="r_a03f629c00c7e2a3b857ebd4c3a992ef7"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#a03f629c00c7e2a3b857ebd4c3a992ef7">level</a> = LoadLevel(&quot;./assets/levels/level1.json&quot;, <a class="el" href="#a34af5e8137396627f278ffbf9da57129">data</a>)</td></tr>
+<tr class="memitem:a34af5e8137396627f278ffbf9da57129" id="r_a34af5e8137396627f278ffbf9da57129"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#a34af5e8137396627f278ffbf9da57129">data</a> = LoadGameData(TestDir)</td></tr>
+<tr class="memitem:a03f629c00c7e2a3b857ebd4c3a992ef7" id="r_a03f629c00c7e2a3b857ebd4c3a992ef7"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#a03f629c00c7e2a3b857ebd4c3a992ef7">level</a> = LoadLevel(TestDir ~ &quot;/level.json&quot;, <a class="el" href="#a34af5e8137396627f278ffbf9da57129">data</a>)</td></tr>
 <tr class="memitem:ab84226c11538bf6b593d211cd91430dc" id="r_ab84226c11538bf6b593d211cd91430dc"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#ab84226c11538bf6b593d211cd91430dc">s</a> = <a class="el" href="#afe3502aec751baa5368fd73863967121">NewSeason</a>(<a class="el" href="#a34af5e8137396627f278ffbf9da57129">data</a>, <a class="el" href="#a03f629c00c7e2a3b857ebd4c3a992ef7">level</a>, 1)</td></tr>
 <tr class="memitem:af7d27655d5f56a3876ce96d8631c2609" id="r_af7d27655d5f56a3876ce96d8631c2609"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#af7d27655d5f56a3876ce96d8631c2609">money</a> = s.money</td></tr>
+<tr class="memitem:a948f259d0d227ebd67c1164ba00a27a0" id="r_a948f259d0d227ebd67c1164ba00a27a0"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a948f259d0d227ebd67c1164ba00a27a0">count</a> = s.items[level.shop[0].id]</td></tr>
 <tr class="memitem:a5a37764dad42af233c5ed1651d96d3ae" id="r_a5a37764dad42af233c5ed1651d96d3ae"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#a5a37764dad42af233c5ed1651d96d3ae">chances</a> = <a class="el" href="#add6b25b4f39333112243e4ccaee69b97">Tomorrow</a>(<a class="el" href="#ab84226c11538bf6b593d211cd91430dc">s</a>, <a class="el" href="#a03f629c00c7e2a3b857ebd4c3a992ef7">level</a>)</td></tr>
 <tr class="memitem:a5b39983a9a76a29f1ba4a35c0d8c5ce8" id="r_a5b39983a9a76a29f1ba4a35c0d8c5ce8"><td class="memItemLeft">level.&#160;</td><td class="memItemRight"><a class="el" href="#a5b39983a9a76a29f1ba4a35c0d8c5ce8">persistence</a> = 1</td></tr>
 <tr class="memitem:a3adcb89330cb93a19f22884593837050" id="r_a3adcb89330cb93a19f22884593837050"><td class="memItemLeft">auto&#160;</td><td class="memItemRight"><a class="el" href="#a3adcb89330cb93a19f22884593837050">today</a> = s.weather</td></tr>
@@ -271,8 +272,8 @@ Variables</h2></td></tr>
 
 </div>
 </div>
-<a id="a77982ed9e76bca2441c961024f6c84be" name="a77982ed9e76bca2441c961024f6c84be"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a77982ed9e76bca2441c961024f6c84be">&#9670;&#160;</a></span>assert() <span class="overload">[3/4]</span></h2>
+<a id="abb568d4ab124fe08ea1afb1fb5d66466" name="abb568d4ab124fe08ea1afb1fb5d66466"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abb568d4ab124fe08ea1afb1fb5d66466">&#9670;&#160;</a></span>assert() <span class="overload">[3/4]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -280,7 +281,7 @@ Variables</h2></td></tr>
         <tr>
           <td class="memname">sim::season::assert </td>
           <td>(</td>
-          <td class="paramtype">s.items.id]</td>          <td class="paramname"><span class="paramname"><em></em></span>[level.shop[0]<span class="paramdefsep"> = </span><span class="paramdefval">=7</span></td><td>)</td>
+          <td class="paramtype">s.items.id]</td>          <td class="paramname"><span class="paramname"><em></em></span>[level.shop[0]<span class="paramdefsep"> = </span><span class="paramdefval">=<a class="el" href="#a948f259d0d227ebd67c1164ba00a27a0">count</a>+1</span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -779,6 +780,20 @@ Variables</h2></td></tr>
 
 </div>
 </div>
+<a id="a948f259d0d227ebd67c1164ba00a27a0" name="a948f259d0d227ebd67c1164ba00a27a0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a948f259d0d227ebd67c1164ba00a27a0">&#9670;&#160;</a></span>count</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int sim::season::count = s.items[level.shop[0].id]</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="a34af5e8137396627f278ffbf9da57129" name="a34af5e8137396627f278ffbf9da57129"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a34af5e8137396627f278ffbf9da57129">&#9670;&#160;</a></span>data</h2>
 
@@ -786,7 +801,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">auto sim::season::data = LoadGameData(&quot;./assets/data&quot;)</td>
+          <td class="memname">auto sim::season::data = LoadGameData(TestDir)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -800,7 +815,7 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">auto sim::season::level = LoadLevel(&quot;./assets/levels/level1.json&quot;, <a class="el" href="#a34af5e8137396627f278ffbf9da57129">data</a>)</td>
+          <td class="memname">auto sim::season::level = LoadLevel(TestDir ~ &quot;/level.json&quot;, <a class="el" href="#a34af5e8137396627f278ffbf9da57129">data</a>)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -875,7 +890,7 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <b>Initial value:</b><div class="fragment"><div class="line">{</div>
-<div class="line">    <span class="keyword">import</span> sim.load</div>
+<div class="line">    <span class="keyword">import</span> sim.load, sim.testdata</div>
 </div><!-- fragment -->
 </div>
 </div>
