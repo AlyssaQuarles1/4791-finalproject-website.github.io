@@ -2,27 +2,63 @@
 <html>
     <head>
         <title>CPSC 4791 Final Project</title>
+        <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans&display=swap" rel="stylesheet">
+        <style>
+            h1, h2, h3 {
+            font-family: 'Pixelify Sans', monospace;
+            }
+            body {
+                margin: 0 auto;
+                background: #FAF7EF;
+                color: #3B3A2E;
+                text-align: center;    
+                font-family: 'Lucida Sans Unicode';
+                line-height: 1.5;
+            }
+            header {
+                background: #B7C9A8;
+                padding: 20px;
+            }
+            main {
+                max-width: 800px;
+                margin: 0 auto;
+                padding: 20px;
+            }
+            video, img {
+                display: block;    
+                margin: 0 auto;
+                max-width: 100%;
+                height: auto;
+            }
+
+        </style>
     </head>
     <body>
-        <h1>Welcome to the website for our Game Engine!</h1>
-        <h2>By Vojtech, Aaliyah, and Alyssa</h2>
-        <h3>Gameplay</h3>
-        <video width="720" controls>
-            <source src="gameplay.mp4" type="video/mp4">
-            Your browser can't play this video.
-        </video>
-        <h3>Documentation</h3>
-        <p>
-            <a href="documentation/index.html">
-                View Game Engine Documentation
-            </a>
-        </p>
-         <h3>Image of Game Engine Architecture</h3>
-        <img src="engine_diagram.png" alt = "Image of Game Engine Architecture" width="600">
-        <h3>Art Credits</h3>
-        <p>
-            The art for the character, both the yellow and red chickens, and the cow were acquired from the <a href="https://maevedevs.itch.io/farm-rpg">Maeve Tiny Farm RPG Asset Pack</a>.
-            The art for the tileset was acquired from the <a href="https://kenney.nl/assets/roguelike-modern-city">Kenny Roguelike Modern City TileSet</a>.
-        </p>
+        <header>
+            <h1>Welcome to the website for our Game Engine!</h1>
+            <h2>By Vojtech, Aaliyah, and Alyssa</h2>
+        </header>
+
+        <main>  
+            <h2>Gameplay</h2>
+            <video width="720" controls>
+                <source src="final_video.mp4#t=0.5" type="video/mp4">
+                Your browser can't play this video.
+            </video>
+            <h2>Documentation</h2>
+            <p>
+                <a href="documentation/index.html">
+                    View Game Engine Documentation
+                </a>
+            </p>
+            <h2>Image of Game Engine Architecture</h2>
+            <img src="engine_diagram.png" alt = "Image of Game Engine Architecture" width="600">
+            <h2>Post Mortem</h2>
+            <h2>Art Credits</h2>
+            <p>
+                The art for the character, both the yellow and red chickens, and the cow were acquired from the <a href="https://maevedevs.itch.io/farm-rpg">Maeve Tiny Farm RPG Asset Pack</a>.
+                The art for the tileset was acquired from the <a href="https://kenney.nl/assets/roguelike-modern-city">Kenny Roguelike Modern City TileSet</a>. The art for the dataeditor background came from <a href="https://free-game-assets.itch.io/nature-landscapes-free-pixel-art">Nature Landscapes Free Pixel Art</a>.
+            </p>
+        </main>
     </body>
 </html>
