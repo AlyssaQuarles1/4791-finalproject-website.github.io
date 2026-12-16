@@ -35,7 +35,18 @@
                 aspect-ratio: 16 / 9;
                 border: none;
             }
-
+            .row {
+                display: flex;
+                gap: 12px;
+                margin-bottom: 12px;
+            }
+            .row img {
+                flex: 1;
+                min-width: 0;
+            }
+            .wide {
+                margin-bottom: 12px;
+            }
         </style>
     </head>
     <body>
@@ -47,14 +58,27 @@
         <main>  
             <h2>Gameplay</h2>
             <iframe width="560" height="315" src="https://www.youtube.com/embed/cKoFgnqvXu8?si=UZlwXN1bxWMuH3af" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            <h3>Screenshots</h3>
+            <div class="row">
+                <img src="pics/pic1.png" alt="Title screen">
+                <img src="pics/pic2.png" alt="Gameplay on the farm">
+            </div>
+
+            <div class="row">
+                <img src="pics/pic3.png" alt="Inventory screen">
+                <img src="pics/pic4.png" alt="Shop screen">
+            </div>
+            <img class="wide" src="pics/pic5.png" alt="Playtest results">
+            <img class="wide" src="pics/pic6.png" alt="Tile picker in the level editor">
+            <h2>Image of Game Engine Architecture</h2>
+            <img src="engine_diagram.png" alt = "Image of Game Engine Architecture" width="600">
             <h2>Documentation</h2>
             <p>
                 <a href="documentation/index.html">
                     View Game Engine Documentation
                 </a>
             </p>
-            <h2>Image of Game Engine Architecture</h2>
-            <img src="engine_diagram.png" alt = "Image of Game Engine Architecture" width="600">
+
             <h2>Post Mortem</h2>
             <h2>Art Credits</h2>
             <p>
