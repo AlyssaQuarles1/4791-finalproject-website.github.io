@@ -80,10 +80,22 @@
             </p>
 
             <h2>Post Mortem</h2>
+            <p>
+                We’re overall pretty happy with the architecture of the engine. The game rules and SDL graphical layer are completely separate, so you don’t need to have a window open for this game to run at all. This is what allowed for a key component of our design, /playtest, where we were able to automate bot farmers playing through hundreds of game seeds in parallel without a window and measure how fair a level is depending on win-rate data. 
+            </p>
+            <p>
+                If we had more time, we would’ve liked to expand on some of the gameplay logic and UI. Although the game has a very intertwined system of days, weather, and raids, adding market saturation or disease mechanics would make the simulation much more dynamic – right now, sell prices are fixed, and there’s no real threat to animals besides starvation. Alongside those mechanics, we would also want to unify the visual look of the game and add a proper level-select screen with levels organized by difficulty based on playtest statistics. 
+            </p>
+            <p>
+                On the technical side, we would focus on optimizing performance. Moving to a spatial hash for lookups, a struct-of-arrays layout, and allocation-free seasons would likely make each simulated season much faster and lighter on memory. /playtest itself also has a lot of room to grow beyond just reporting raw win rates. Ideally, we would be able to offer a more detailed statistical report of the output so we could proactively warn developers about overpowered mechanics for the level. Since every season is recorded as a list of commands, it would also be neat if we could feed suspicious bot logs back into the graphical layer so developers could visually see what went wrong. 
+            </p>
+            <p>
+                That being said, we had a lot of fun making this and hope you enjoy playing!
+            </p>
             <h2>Art Credits</h2>
             <p>
                 The art for the character, both the yellow and red chickens, and the cow were acquired from the <a href="https://maevedevs.itch.io/farm-rpg">Maeve Tiny Farm RPG Asset Pack</a>.
-                The art for the tileset was acquired from the <a href="https://kenney.nl/assets/roguelike-modern-city">Kenny Roguelike Modern City TileSet</a>. The art for the dataeditor background came from <a href="https://free-game-assets.itch.io/nature-landscapes-free-pixel-art">Nature Landscapes Free Pixel Art</a>.
+                The art for the tileset was acquired from the <a href="https://kenney.nl/assets/roguelike-modern-city">Kenny Roguelike Modern City TileSet</a>. The art for the datae ditor background came from <a href="https://free-game-assets.itch.io/nature-landscapes-free-pixel-art">Nature Landscapes Free Pixel Art</a>.
             </p>
         </main>
     </body>
